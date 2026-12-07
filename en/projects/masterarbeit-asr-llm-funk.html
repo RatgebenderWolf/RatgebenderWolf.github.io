@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Master&#x27;s thesis — knowledge-based LLM post-correction for dialectal fire service radio | Ralf Hörhager</title>
+<meta name="description" content="Master&#x27;s thesis: how much does knowledge-based LLM post-correction improve speech recognition of dialectal fire service radio in Lower Austria? A controlled experiment on a purpose-built dataset.">
+<meta name="author" content="Ralf Hörhager">
+<link rel="canonical" href="https://ralfhoerhager.com/en/projects/masterarbeit-asr-llm-funk.html">
+<link rel="alternate" hreflang="de" href="https://ralfhoerhager.com/projects/masterarbeit-asr-llm-funk.html">
+<link rel="alternate" hreflang="en" href="https://ralfhoerhager.com/en/projects/masterarbeit-asr-llm-funk.html">
+<link rel="alternate" hreflang="x-default" href="https://ralfhoerhager.com/projects/masterarbeit-asr-llm-funk.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Master&#x27;s thesis — knowledge-based LLM post-correction for dialectal fire service radio">
+<meta property="og:description" content="Radio channel, dialect and knowledge base — what drives the word error rate of speech recognition on fire service radio?">
+<meta property="og:url" content="https://ralfhoerhager.com/en/projects/masterarbeit-asr-llm-funk.html">
+<meta property="og:image" content="https://ralfhoerhager.com/images/profile.jpg">
+<meta property="og:locale" content="en">
+<meta property="og:locale:alternate" content="de_AT">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="Hauptnavigation">
+    <a href="/en/" class="nav-brand">Ralf Hörhager</a>
+    <ul class="nav-links">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/projects.html" class="active">Projects</a></li>
+      <li><a href="/en/gallery.html">Gallery</a></li>
+      <li><a href="/en/#kontakt">Contact</a></li>
+    </ul>
+    <div class="lang-toggle" aria-label="Sprache / Language">
+      <a href="/projects/masterarbeit-asr-llm-funk.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+      <span aria-current="true">EN</span>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+<section class="detail-top">
+  <div class="wrap detail-hero">
+    <a href="/en/projects.html" class="back-link">← Back to timeline</a>
+    <p class="eyebrow">Master's project — master's thesis</p>
+    <h1>Evaluating Knowledge-Based LLM Post-Correction for Automatic Speech Recognition of Dialectal Fire Department Radio Communications in Lower Austria</h1>
+    <div class="detail-meta">
+      <span class="status ongoing">Ongoing</span>
+      <span class="when mono">11.2026 — present</span>
+    </div>
+  </div>
+</section>
+
+<section class="detail-main">
+  <div class="wrap">
+    <div class="detail-body">
+
+      <p class="eyebrow">About</p>
+      <p>
+        
+        The master's thesis deals with the automatic transcription of fire service radio. Freely available speech recognisers such as Whisper now deliver good results on standard German — but with strong dialect the word error rate (WER) rises sharply. Radio traffic adds further hurdles: the poor acoustics of the radio channel, technical terminology, call signs and very short transmissions.
+      </p>
+      <p>
+        
+        A common way to reduce such errors without retraining the speech recogniser is to post-correct the transcript with a large language model (LLM). The thesis investigates how much this post-correction actually achieves on dialectal radio traffic in Lower Austria — and whether a <strong>knowledge base</strong> of call signs, vehicle designations and place names strengthens the effect further. In the literature reviewed, this question has not yet been examined for German-language dialectal radio with call signs and local place names.
+      </p>
+
+      <p class="eyebrow">Research questions</p>
+      <ul>
+        <li><strong>Radio transmission:</strong> how much does transmission over radio increase the WER compared with the same recording made with a microphone?</li>
+        <li><strong>Post-correction and knowledge base:</strong> how does the WER differ between speech recognition alone, LLM post-correction without and LLM post-correction with a knowledge base?</li>
+        <li><strong>Dialect:</strong> how does the WER differ between transmissions spoken in dialect and in standard German — with identical content and the same speaker?</li>
+      </ul>
+
+      <p class="eyebrow">Approach</p>
+      <p>
+        
+        The thesis follows a design science research approach: the <a href="/en/projects/arcta-funkprotokoll.html">ARCTA</a> system developed in the preceding master's projects is evaluated in a controlled experiment on fixed test material. For the question on post-correction and the knowledge base, individual components are switched on and off (an ablation study); for radio channel and dialect, only the input condition is varied. Because everything else stays the same, differences in WER can be attributed to that one variable. Statistical significance is assessed with paired bootstrap confidence intervals.
+      </p>
+      <p>
+        
+        Alongside the WER, an <strong>entity error rate</strong> is reported: the share of call signs and place names that are not reproduced exactly. Especially for rare proper nouns, the contribution of a knowledge base would otherwise easily get lost in the overall WER.
+      </p>
+
+      <p class="eyebrow">Purpose-built dataset</p>
+      <p>
+        
+        Since no suitable real-world data is available, a custom dataset is being built from radio training scripts, some of them based on real operational and training templates. Six to ten speakers of different ages record around twelve scenarios — for example a complete fire service operation — once in standard German and once in their own Lower Austrian dialect. Transmissions are made with PMR446 handheld radios; a software defined radio (SDR) captures the transmitted signal while a microphone records the reference signal at the same time.
+      </p>
+
+      <div class="figures">
+        <div>
+          <span class="num">~12</span>
+          <span class="label">Scenarios</span>
+        </div>
+        <div>
+          <span class="num">6–10</span>
+          <span class="label">Speakers</span>
+        </div>
+        <div>
+          <span class="num">4</span>
+          <span class="label">Recordings per scenario</span>
+        </div>
+        <div>
+          <span class="num">~10.000</span>
+          <span class="label">Words in total</span>
+        </div>
+      </div>
+
+      <div class="table-scroll">
+        <table class="data-table">
+          <caption>Four recordings per scenario, from combining language variety and transmission channel.</caption>
+          <thead>
+            <tr>
+              <th scope="col"></th>
+              <th scope="col">Microphone</th>
+              <th scope="col">Radio</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Standard German</th><td>Standard / microphone</td><td>Standard / radio</td></tr>
+            <tr><th scope="row">Dialect</th><td>Dialect / microphone</td><td>Dialect / radio</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        
+        This paired setup — same content, same speakers, once in dialect and once in standard German, once via microphone and once via radio — makes it possible to examine the effects of acoustics and dialect separately. Each recording has a manually produced standard-German reference transcript, so what is measured is how well the system turns speech into normalised standard German, not how faithfully it reproduces the dialect word for word.
+      </p>
+
+      <p class="eyebrow">Knowledge base</p>
+      <p>
+        
+        The knowledge base is compiled from public sources and is independent of the test scripts. It covers all fire departments under the Melk district fire command including corporate fire departments, every locality in the district, around 20 generic vehicle call signs (e.g. "Tank", "Pumpe", "Kommando"), cross-organisational call signs and procedural rules from the Lower Austrian radio regulations. Because call signs combine a vehicle and a place (e.g. "Tank Leiben"), it implicitly covers far more call signs than appear in the scenarios. It is frozen before the evaluation and not adjusted to the results afterwards.
+      </p>
+
+      <p class="eyebrow">Schedule</p>
+      <ul>
+        <li><strong>11.2026</strong> — proposal submitted and approved</li>
+        <li><strong>12.2026</strong> — data collection tool</li>
+        <li><strong>02.2027</strong> — recordings and reference transcripts completed</li>
+        <li><strong>03.2027</strong> — inference, WER calculation and statistical analysis</li>
+        <li><strong>05.2027</strong> — submission of the thesis</li>
+        <li><strong>06.2027</strong> — master's examination</li>
+      </ul>
+
+      <p class="eyebrow">Scope</p>
+      <p>
+        
+        No training or fine-tuning of speech recognisers, no real-time processing, no claim to validity in real operations and no user study. Only constructed content is recorded, no real operational data.
+      </p>
+
+      <ul class="spec-list">
+        <li><span class="spec-key" lang="en">Type</span><span>Master's thesis — Interactive Technologies, St. Pölten UAS</span></li>
+        <li><span class="spec-key" lang="en">Period</span><span>11.2026 — expected 06.2027</span></li>
+        <li><span class="spec-key" lang="en">Field</span><span>Automatic speech recognition (ASR), large language models, emergency service radio</span></li>
+        <li><span class="spec-key" lang="en">Method</span><span>Design science research, controlled experiment, ablation study</span></li>
+        <li><span class="spec-key" lang="en">Tools</span><span>ARCTA, Whisper, Ollama, PMR446 radios, SDR receiver</span></li>
+        <li><span class="spec-key" lang="en">Status</span><span>Ongoing</span></li>
+        <li><span class="spec-key" lang="en">Last updated</span><span><time datetime="2026-12-07">7 Dec 2026</time></span></li>
+      </ul>
+    </div>
+
+    <div class="detail-nav">
+      <a href="/en/projects.html">← All projects</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-grid">
+    <span class="footer-note">© 2026 Ralf Hörhager</span>
+    <ul class="footer-links">
+      <li><a href="/en/">Home</a></li>
+      <li><a href="/en/projects.html">Projects</a></li>
+      <li><a href="/en/#kontakt">Contact</a></li>
+      <li><a href="/en/gallery.html">Gallery</a></li>
+      <li><a href="https://github.com/RatgebenderWolf" rel="me noopener">GitHub</a></li>
+    </ul>
+  </div>
+  <div class="wrap footer-legal">
+    <a href="/en/impressum.html">Legal notice</a>
+    <a href="/en/datenschutz.html">Privacy</a>
+    <span class="footer-updated">Last updated <time datetime="2026-12-07">7 Dec 2026</time></span>
+  </div>
+</footer>
+
+</body>
+</html>

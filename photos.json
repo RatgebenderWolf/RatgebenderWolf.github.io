@@ -132,11 +132,186 @@
     "luftaufnahme": {
       "de": "Luftaufnahme",
       "en": "Aerial view"
+    },
+    "pflanzen": {
+      "de": "Pflanzen",
+      "en": "Plants"
+    },
+    "herbstlaub": {
+      "de": "Herbstlaub",
+      "en": "Autumn foliage"
+    },
+    "schienen": {
+      "de": "Schienen",
+      "en": "Rails"
+    },
+    "gleis": {
+      "de": "Gleis",
+      "en": "Track"
+    },
+    "tunnel": {
+      "de": "Eisenbahntunnel",
+      "en": "Railroad Tunnel"
+    },
+    "waggon": {
+      "de": "Waggon",
+      "en": "Wagon"
     }
   },
   "photos": [
     {
-      "datei": "IMG_8020.JPG",
+      "datei": "2026-10-11_IMG_8144.JPG",
+      "datum": "2026-10-11",
+      "ort": "Weitenegg",
+      "tags": [
+        "gebaeude",
+        "herbstlaub",
+        "himmel",
+        "pflanzen"
+      ],
+      "kamera": "Canon EOS 2000D",
+      "de": "",
+      "en": "",
+      "exif": {
+        "datum": "2026-10-11",
+        "kamera": "Canon EOS 2000D",
+        "objektiv": "EF50mm f/1.8 STM",
+        "brennweite": "50 mm",
+        "blende": "f/5",
+        "belichtung": "1/2500 s",
+        "iso": "800"
+      },
+      "original": "IMG_8144.JPG"
+    },
+    {
+      "datei": "2026-10-11_IMG_8147.JPG",
+      "datum": "2026-10-11",
+      "ort": "Weitenegg",
+      "tags": [
+        "blume",
+        "pflanzen"
+      ],
+      "kamera": "Canon EOS 2000D",
+      "de": "",
+      "en": "",
+      "exif": {
+        "datum": "2026-10-11",
+        "kamera": "Canon EOS 2000D",
+        "objektiv": "EF50mm f/1.8 STM",
+        "brennweite": "50 mm",
+        "blende": "f/5",
+        "belichtung": "1/400 s",
+        "iso": "800"
+      },
+      "original": "IMG_8147.JPG"
+    },
+    {
+      "datei": "2026-10-11_IMG_8150.JPG",
+      "datum": "2026-10-11",
+      "ort": "Weitenegg",
+      "tags": [
+        "gebaeude",
+        "gleis",
+        "himmel",
+        "landschaft",
+        "pflanzen",
+        "schienen",
+        "wasser"
+      ],
+      "kamera": "Canon EOS 2000D",
+      "de": "",
+      "en": "",
+      "exif": {
+        "datum": "2026-10-11",
+        "kamera": "Canon EOS 2000D",
+        "objektiv": "EF50mm f/1.8 STM",
+        "brennweite": "50 mm",
+        "blende": "f/6.3",
+        "belichtung": "1/1000 s",
+        "iso": "800"
+      },
+      "original": "IMG_8150.JPG"
+    },
+    {
+      "datei": "2026-10-11_IMG_8154.JPG",
+      "datum": "2026-10-11",
+      "ort": "Weitenegg",
+      "tags": [
+        "gleis",
+        "schienen",
+        "tunnel",
+        "waggon"
+      ],
+      "kamera": "Canon EOS 2000D",
+      "de": "",
+      "en": "",
+      "exif": {
+        "datum": "2026-10-11",
+        "kamera": "Canon EOS 2000D",
+        "objektiv": "EF50mm f/1.8 STM",
+        "brennweite": "50 mm",
+        "blende": "f/6.3",
+        "belichtung": "1/640 s",
+        "iso": "800"
+      },
+      "original": "IMG_8154.JPG"
+    },
+    {
+      "datei": "2026-10-11_IMG_8179.JPG",
+      "datum": "2026-10-11",
+      "ort": "Weitenegg",
+      "tags": [
+        "gleis",
+        "himmel",
+        "landschaft",
+        "pflanzen",
+        "schienen",
+        "tunnel",
+        "waggon"
+      ],
+      "kamera": "Canon EOS 2000D",
+      "de": "",
+      "en": "",
+      "exif": {
+        "datum": "2026-10-11",
+        "kamera": "Canon EOS 2000D",
+        "objektiv": "EF50mm f/1.8 STM",
+        "brennweite": "50 mm",
+        "blende": "f/5",
+        "belichtung": "1/200 s",
+        "iso": "100"
+      },
+      "original": "IMG_8179.JPG"
+    },
+    {
+      "datei": "2026-10-11_IMG_8183.JPG",
+      "datum": "2026-10-11",
+      "ort": "Weitenegg",
+      "tags": [
+        "baum",
+        "herbstlaub",
+        "himmel",
+        "landschaft",
+        "pflanzen",
+        "wald",
+        "wasser"
+      ],
+      "kamera": "Canon EOS 2000D",
+      "de": "",
+      "en": "",
+      "exif": {
+        "datum": "2026-10-11",
+        "kamera": "Canon EOS 2000D",
+        "objektiv": "EF50mm f/1.8 STM",
+        "brennweite": "50 mm",
+        "blende": "f/5.6",
+        "belichtung": "1/250 s",
+        "iso": "100"
+      },
+      "original": "IMG_8183.JPG"
+    },
+    {
+      "datei": "2026-10-07_IMG_8020.JPG",
       "datum": "2026-10-07",
       "ort": "Klein-Pöchlarn",
       "tags": [
@@ -157,10 +332,11 @@
         "blende": "f/4",
         "belichtung": "1/400 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_8020.JPG"
     },
     {
-      "datei": "IMG_8033.JPG",
+      "datei": "2026-10-07_IMG_8033.JPG",
       "datum": "2026-10-07",
       "ort": "Klein-Pöchlarn",
       "tags": [
@@ -180,10 +356,11 @@
         "blende": "f/5.6",
         "belichtung": "1/100 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_8033.JPG"
     },
     {
-      "datei": "IMG_8041.JPG",
+      "datei": "2026-10-07_IMG_8041.JPG",
       "datum": "2026-10-07",
       "ort": "Klein-Pöchlarn",
       "tags": [
@@ -203,10 +380,11 @@
         "blende": "f/5.6",
         "belichtung": "1/640 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_8041.JPG"
     },
     {
-      "datei": "IMG_8042.JPG",
+      "datei": "2026-10-07_IMG_8042.JPG",
       "datum": "2026-10-07",
       "ort": "Klein-Pöchlarn",
       "tags": [
@@ -226,10 +404,11 @@
         "blende": "f/5.6",
         "belichtung": "1/640 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_8042.JPG"
     },
     {
-      "datei": "IMG_8043.JPG",
+      "datei": "2026-10-07_IMG_8043.JPG",
       "datum": "2026-10-07",
       "ort": "Klein-Pöchlarn",
       "tags": [
@@ -249,10 +428,11 @@
         "blende": "f/5.6",
         "belichtung": "1/640 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_8043.JPG"
     },
     {
-      "datei": "IMG_8054.JPG",
+      "datei": "2026-10-07_IMG_8054.JPG",
       "datum": "2026-10-07",
       "ort": "Klein-Pöchlarn",
       "tags": [
@@ -272,10 +452,11 @@
         "blende": "f/5.6",
         "belichtung": "1/1000 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_8054.JPG"
     },
     {
-      "datei": "IMG_8055.JPG",
+      "datei": "2026-10-07_IMG_8055.JPG",
       "datum": "2026-10-07",
       "ort": "Klein-Pöchlarn",
       "tags": [
@@ -295,10 +476,11 @@
         "blende": "f/5.6",
         "belichtung": "1/1000 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_8055.JPG"
     },
     {
-      "datei": "IMG_8069.JPG",
+      "datei": "2026-10-07_IMG_8069.JPG",
       "datum": "2026-10-07",
       "ort": "Klein-Pöchlarn",
       "tags": [
@@ -318,10 +500,11 @@
         "blende": "f/5.6",
         "belichtung": "1/400 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_8069.JPG"
     },
     {
-      "datei": "IMG_8073.JPG",
+      "datei": "2026-10-07_IMG_8073.JPG",
       "datum": "2026-10-07",
       "ort": "Klein-Pöchlarn",
       "tags": [
@@ -341,10 +524,11 @@
         "blende": "f/6.3",
         "belichtung": "1/400 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_8073.JPG"
     },
     {
-      "datei": "IMG_8074.JPG",
+      "datei": "2026-10-07_IMG_8074.JPG",
       "datum": "2026-10-07",
       "ort": "Klein-Pöchlarn",
       "tags": [
@@ -364,10 +548,11 @@
         "blende": "f/6.3",
         "belichtung": "1/400 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_8074.JPG"
     },
     {
-      "datei": "IMG_8089.JPG",
+      "datei": "2026-10-07_IMG_8089.JPG",
       "datum": "2026-10-07",
       "ort": "Klein-Pöchlarn",
       "tags": [
@@ -386,10 +571,11 @@
         "blende": "f/6.3",
         "belichtung": "1/640 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_8089.JPG"
     },
     {
-      "datei": "IMG_8127.JPG",
+      "datei": "2026-10-07_IMG_8127.JPG",
       "datum": "2026-10-07",
       "ort": "Klein-Pöchlarn",
       "tags": [
@@ -406,10 +592,11 @@
         "blende": "f/2.2",
         "belichtung": "1/320 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_8127.JPG"
     },
     {
-      "datei": "IMG_7910.JPG",
+      "datei": "2026-10-03_IMG_7910.JPG",
       "datum": "2026-10-03",
       "ort": "Emmersdorf",
       "tags": [
@@ -430,10 +617,11 @@
         "blende": "f/11",
         "belichtung": "1/60 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_7910.JPG"
     },
     {
-      "datei": "IMG_7919.JPG",
+      "datei": "2026-10-03_IMG_7919.JPG",
       "datum": "2026-10-03",
       "ort": "Emmersdorf",
       "tags": [
@@ -453,10 +641,11 @@
         "blende": "f/25",
         "belichtung": "1/15 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_7919.JPG"
     },
     {
-      "datei": "IMG_7929.JPG",
+      "datei": "2026-10-03_IMG_7929.JPG",
       "datum": "2026-10-03",
       "ort": "Emmersdorf",
       "tags": [
@@ -477,10 +666,11 @@
         "blende": "f/5.6",
         "belichtung": "1/200 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_7929.JPG"
     },
     {
-      "datei": "IMG_7961.JPG",
+      "datei": "2026-10-03_IMG_7961.JPG",
       "datum": "2026-10-03",
       "ort": "Emmersdorf",
       "tags": [
@@ -501,10 +691,11 @@
         "blende": "f/9",
         "belichtung": "1/320 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_7961.JPG"
     },
     {
-      "datei": "IMG_7963.JPG",
+      "datei": "2026-10-03_IMG_7963.JPG",
       "datum": "2026-10-03",
       "ort": "Emmersdorf",
       "tags": [
@@ -524,10 +715,11 @@
         "blende": "f/9",
         "belichtung": "1/400 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_7963.JPG"
     },
     {
-      "datei": "IMG_7997.JPG",
+      "datei": "2026-10-03_IMG_7997.JPG",
       "datum": "2026-10-03",
       "ort": "Emmersdorf",
       "tags": [
@@ -547,10 +739,11 @@
         "blende": "f/2.5",
         "belichtung": "1/1000 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_7997.JPG"
     },
     {
-      "datei": "IMG_8008.JPG",
+      "datei": "2026-10-03_IMG_8008.JPG",
       "datum": "2026-10-03",
       "ort": "Emmersdorf",
       "tags": [
@@ -569,10 +762,11 @@
         "blende": "f/5",
         "belichtung": "1/60 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_8008.JPG"
     },
     {
-      "datei": "IMG_8011.JPG",
+      "datei": "2026-10-03_IMG_8011.JPG",
       "datum": "2026-10-03",
       "ort": "Emmersdorf",
       "tags": [
@@ -594,10 +788,11 @@
         "blende": "f/3.5",
         "belichtung": "1/640 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_8011.JPG"
     },
     {
-      "datei": "IMG_8015.JPG",
+      "datei": "2026-10-03_IMG_8015.JPG",
       "datum": "2026-10-03",
       "ort": "Emmersdorf",
       "tags": [
@@ -616,10 +811,11 @@
         "blende": "f/3.5",
         "belichtung": "1/200 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_8015.JPG"
     },
     {
-      "datei": "IMG_8017.JPG",
+      "datei": "2026-10-03_IMG_8017.JPG",
       "datum": "2026-10-03",
       "ort": "Emmersdorf",
       "tags": [
@@ -638,10 +834,11 @@
         "blende": "f/1.8",
         "belichtung": "1/320 s",
         "iso": "1600"
-      }
+      },
+      "original": "IMG_8017.JPG"
     },
     {
-      "datei": "IMG_7900.JPG",
+      "datei": "2026-09-26_IMG_7900.JPG",
       "datum": "2026-09-26",
       "ort": "Leiben",
       "tags": [
@@ -659,10 +856,11 @@
         "blende": "f/13",
         "belichtung": "1/400 s",
         "iso": "400"
-      }
+      },
+      "original": "IMG_7900.JPG"
     },
     {
-      "datei": "IMG_7874.JPG",
+      "datei": "2026-09-20_IMG_7874.JPG",
       "datum": "2026-09-20",
       "ort": "Weitenegg",
       "tags": [
@@ -682,10 +880,11 @@
         "blende": "f/13",
         "belichtung": "1/400 s",
         "iso": "400"
-      }
+      },
+      "original": "IMG_7874.JPG"
     },
     {
-      "datei": "IMG_7897.JPG",
+      "datei": "2026-09-20_IMG_7897.JPG",
       "datum": "2026-09-20",
       "ort": "Weitenegg",
       "tags": [
@@ -703,10 +902,11 @@
         "blende": "f/13",
         "belichtung": "1/500 s",
         "iso": "400"
-      }
+      },
+      "original": "IMG_7897.JPG"
     },
     {
-      "datei": "IMG_7787.JPG",
+      "datei": "2026-09-11_IMG_7787.JPG",
       "datum": "2026-09-11",
       "ort": "Leiben",
       "tags": [
@@ -723,10 +923,11 @@
         "blende": "f/3.5",
         "belichtung": "1/1000 s",
         "iso": "400"
-      }
+      },
+      "original": "IMG_7787.JPG"
     },
     {
-      "datei": "IMG_7796.JPG",
+      "datei": "2026-09-11_IMG_7796.JPG",
       "datum": "2026-09-11",
       "ort": "Leiben",
       "tags": [
@@ -743,10 +944,11 @@
         "blende": "f/5",
         "belichtung": "1/200 s",
         "iso": "1600"
-      }
+      },
+      "original": "IMG_7796.JPG"
     },
     {
-      "datei": "IMG_7856.JPG",
+      "datei": "2026-09-11_IMG_7856.JPG",
       "datum": "2026-09-11",
       "ort": "Hain",
       "tags": [
@@ -765,10 +967,11 @@
         "blende": "f/5",
         "belichtung": "1/125 s",
         "iso": "400"
-      }
+      },
+      "original": "IMG_7856.JPG"
     },
     {
-      "datei": "IMG_7858.JPG",
+      "datei": "2026-09-11_IMG_7858.JPG",
       "datum": "2026-09-11",
       "ort": "Hain",
       "tags": [
@@ -786,10 +989,11 @@
         "blende": "f/5",
         "belichtung": "1/250 s",
         "iso": "400"
-      }
+      },
+      "original": "IMG_7858.JPG"
     },
     {
-      "datei": "IMG_7859.JPG",
+      "datei": "2026-09-11_IMG_7859.JPG",
       "datum": "2026-09-11",
       "ort": "Hain",
       "tags": [
@@ -807,10 +1011,11 @@
         "blende": "f/2.8",
         "belichtung": "1/500 s",
         "iso": "400"
-      }
+      },
+      "original": "IMG_7859.JPG"
     },
     {
-      "datei": "IMG_7712.JPG",
+      "datei": "2026-09-09_IMG_7712.JPG",
       "datum": "2026-09-09",
       "ort": "Leiben",
       "tags": [
@@ -828,10 +1033,11 @@
         "blende": "f/1.8",
         "belichtung": "1/320 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_7712.JPG"
     },
     {
-      "datei": "IMG_7658.JPG",
+      "datei": "2026-09-07_IMG_7658.JPG",
       "datum": "2026-09-07",
       "ort": "Leiben",
       "tags": [
@@ -848,10 +1054,11 @@
         "blende": "f/5.6",
         "belichtung": "1/250 s",
         "iso": "400"
-      }
+      },
+      "original": "IMG_7658.JPG"
     },
     {
-      "datei": "IMG_7692.JPG",
+      "datei": "2026-09-07_IMG_7692.JPG",
       "datum": "2026-09-07",
       "ort": "Leiben",
       "tags": [
@@ -871,10 +1078,11 @@
         "blende": "f/5.6",
         "belichtung": "1/1250 s",
         "iso": "400"
-      }
+      },
+      "original": "IMG_7692.JPG"
     },
     {
-      "datei": "IMG_7702.JPG",
+      "datei": "2026-09-07_IMG_7702.JPG",
       "datum": "2026-09-07",
       "ort": "Leiben",
       "tags": [
@@ -892,10 +1100,11 @@
         "blende": "f/5",
         "belichtung": "1/1250 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_7702.JPG"
     },
     {
-      "datei": "IMG_7590.JPG",
+      "datei": "2026-09-06_IMG_7590.JPG",
       "datum": "2026-09-06",
       "ort": "Pömling",
       "tags": [
@@ -913,10 +1122,11 @@
         "blende": "f/5.6",
         "belichtung": "1/200 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_7590.JPG"
     },
     {
-      "datei": "IMG_7591.JPG",
+      "datei": "2026-09-06_IMG_7591.JPG",
       "datum": "2026-09-06",
       "ort": "Pömling",
       "tags": [
@@ -934,10 +1144,11 @@
         "blende": "f/5.6",
         "belichtung": "1/200 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_7591.JPG"
     },
     {
-      "datei": "IMG_7610.JPG",
+      "datei": "2026-09-06_IMG_7610.JPG",
       "datum": "2026-09-06",
       "ort": "Pömling",
       "tags": [
@@ -955,10 +1166,11 @@
         "blende": "f/5.6",
         "belichtung": "1/125 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_7610.JPG"
     },
     {
-      "datei": "IMG_7623.JPG",
+      "datei": "2026-09-06_IMG_7623.JPG",
       "datum": "2026-09-06",
       "ort": "Pömling",
       "tags": [
@@ -976,10 +1188,11 @@
         "blende": "f/4",
         "belichtung": "1/200 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_7623.JPG"
     },
     {
-      "datei": "IMG_7513.JPG",
+      "datei": "2026-09-05_IMG_7513.JPG",
       "datum": "2026-09-05",
       "ort": "Luberegg",
       "tags": [
@@ -999,10 +1212,11 @@
         "blende": "f/5.6",
         "belichtung": "1/500 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_7513.JPG"
     },
     {
-      "datei": "IMG_7255.JPG",
+      "datei": "2026-09-04_IMG_7255.JPG",
       "datum": "2026-09-04",
       "ort": "Leiben",
       "tags": [
@@ -1019,10 +1233,11 @@
         "blende": "f/7.1",
         "belichtung": "1/400 s",
         "iso": "200"
-      }
+      },
+      "original": "IMG_7255.JPG"
     },
     {
-      "datei": "IMG_7255_01_crop.jpeg",
+      "datei": "2026-09-04_IMG_7255_01_crop.jpeg",
       "datum": "2026-09-04",
       "ort": "Leiben",
       "tags": [
@@ -1039,10 +1254,11 @@
         "blende": "f/7.1",
         "belichtung": "1/400 s",
         "iso": "200"
-      }
+      },
+      "original": "IMG_7255_01_crop.jpeg"
     },
     {
-      "datei": "IMG_7270_01_crop.jpeg",
+      "datei": "2026-09-04_IMG_7270_01_crop.jpeg",
       "datum": "2026-09-04",
       "ort": "Leiben",
       "tags": [
@@ -1060,10 +1276,11 @@
         "blende": "f/5.6",
         "belichtung": "1/1000 s",
         "iso": "200"
-      }
+      },
+      "original": "IMG_7270_01_crop.jpeg"
     },
     {
-      "datei": "IMG_7310_02_crop.jpeg",
+      "datei": "2026-09-04_IMG_7310_02_crop.jpeg",
       "datum": "2026-09-04",
       "ort": "Leiben",
       "tags": [
@@ -1080,10 +1297,11 @@
         "blende": "f/5",
         "belichtung": "1/40 s",
         "iso": "800"
-      }
+      },
+      "original": "IMG_7310_02_crop.jpeg"
     },
     {
-      "datei": "IMG_7333.JPG",
+      "datei": "2026-09-04_IMG_7333.JPG",
       "datum": "2026-09-04",
       "ort": "Leiben",
       "tags": [
@@ -1101,10 +1319,11 @@
         "blende": "f/1.8",
         "belichtung": "1/400 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_7333.JPG"
     },
     {
-      "datei": "hdr_01_02_gimp.png",
+      "datei": "2026-08-22_hdr_01_02_gimp.png",
       "datum": "2026-08-22",
       "ort": "Ybbs",
       "tags": [
@@ -1125,35 +1344,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "hdr_01_02_gimp.png"
     },
     {
-      "datei": "hdr_02_01_gimp.png",
-      "datum": "2026-08-22",
-      "ort": "Ybbs",
-      "tags": [
-        "donau",
-        "hdr",
-        "landschaft",
-        "ortschaft",
-        "sonnenuntergang",
-        "wasser"
-      ],
-      "exif": {
-        "datum": "",
-        "kamera": "",
-        "objektiv": "",
-        "brennweite": "",
-        "blende": "",
-        "belichtung": "",
-        "iso": ""
-      },
-      "kamera": "Canon EOS 2000D",
-      "de": "",
-      "en": ""
-    },
-    {
-      "datei": "hdr_03_02_gimp.png",
+      "datei": "2026-08-22_hdr_02_01_gimp.png",
       "datum": "2026-08-22",
       "ort": "Ybbs",
       "tags": [
@@ -1175,10 +1370,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "hdr_02_01_gimp.png"
     },
     {
-      "datei": "hdr_04_01_gimp.png",
+      "datei": "2026-08-22_hdr_03_02_gimp.png",
       "datum": "2026-08-22",
       "ort": "Ybbs",
       "tags": [
@@ -1200,10 +1396,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "hdr_03_02_gimp.png"
     },
     {
-      "datei": "hdr_05_02_gimp.png",
+      "datei": "2026-08-22_hdr_04_01_gimp.png",
       "datum": "2026-08-22",
       "ort": "Ybbs",
       "tags": [
@@ -1225,10 +1422,37 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "hdr_04_01_gimp.png"
     },
     {
-      "datei": "IMG_7224.JPG",
+      "datei": "2026-08-22_hdr_05_02_gimp.png",
+      "datum": "2026-08-22",
+      "ort": "Ybbs",
+      "tags": [
+        "donau",
+        "hdr",
+        "landschaft",
+        "ortschaft",
+        "sonnenuntergang",
+        "wasser"
+      ],
+      "exif": {
+        "datum": "",
+        "kamera": "",
+        "objektiv": "",
+        "brennweite": "",
+        "blende": "",
+        "belichtung": "",
+        "iso": ""
+      },
+      "kamera": "Canon EOS 2000D",
+      "de": "",
+      "en": "",
+      "original": "hdr_05_02_gimp.png"
+    },
+    {
+      "datei": "2026-08-15_IMG_7224.JPG",
       "datum": "2026-08-15",
       "ort": "Melk",
       "tags": [
@@ -1247,10 +1471,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "IMG_7224.JPG"
     },
     {
-      "datei": "IMG_7242.JPG",
+      "datei": "2026-08-15_IMG_7242.JPG",
       "datum": "2026-08-15",
       "ort": "Melk",
       "tags": [
@@ -1269,10 +1494,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "IMG_7242.JPG"
     },
     {
-      "datei": "IMG_7199.JPG",
+      "datei": "2026-08-15_IMG_7199.JPG",
       "datum": "2026-08-15",
       "ort": "Melk",
       "tags": [
@@ -1291,10 +1517,11 @@
         "blende": "f/5.6",
         "belichtung": "1/400 s",
         "iso": "200"
-      }
+      },
+      "original": "IMG_7199.JPG"
     },
     {
-      "datei": "result_444s.jpg",
+      "datei": "2026-08-14_result_444s.jpg",
       "datum": "2026-08-14",
       "ort": "Leiben",
       "tags": [
@@ -1313,10 +1540,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "result_444s.jpg"
     },
     {
-      "datei": "result_528s.jpg",
+      "datei": "2026-08-14_result_528s.jpg",
       "datum": "2026-08-14",
       "ort": "Leiben",
       "tags": [
@@ -1335,10 +1563,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "result_528s.jpg"
     },
     {
-      "datei": "result_570s.jpg",
+      "datei": "2026-08-14_result_570s.jpg",
       "datum": "2026-08-14",
       "ort": "Leiben",
       "tags": [
@@ -1357,10 +1586,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "result_570s.jpg"
     },
     {
-      "datei": "result_612s.jpg",
+      "datei": "2026-08-14_result_612s.jpg",
       "datum": "2026-08-14",
       "ort": "Leiben",
       "tags": [
@@ -1379,10 +1609,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "result_612s.jpg"
     },
     {
-      "datei": "hdr_06_01.jpg",
+      "datei": "2026-08-11_hdr_06_01.jpg",
       "datum": "2026-08-11",
       "ort": "Ybbs",
       "tags": [
@@ -1403,10 +1634,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "hdr_06_01.jpg"
     },
     {
-      "datei": "hdr_08_01.jpg",
+      "datei": "2026-08-11_hdr_08_01.jpg",
       "datum": "2026-08-11",
       "ort": "Ybbs",
       "tags": [
@@ -1427,10 +1659,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "hdr_08_01.jpg"
     },
     {
-      "datei": "hdr_09_01.jpg",
+      "datei": "2026-08-11_hdr_09_01.jpg",
       "datum": "2026-08-11",
       "ort": "Ybbs",
       "tags": [
@@ -1452,10 +1685,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "hdr_09_01.jpg"
     },
     {
-      "datei": "IMG_5496.JPG",
+      "datei": "2026-08-04_IMG_5496.JPG",
       "datum": "2026-08-04",
       "ort": "Leiben",
       "tags": [
@@ -1476,10 +1710,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "IMG_5496.JPG"
     },
     {
-      "datei": "hdr_01.jpg",
+      "datei": "2026-08-04_hdr_01.jpg",
       "datum": "2026-08-04",
       "ort": "Leiben",
       "tags": [
@@ -1499,10 +1734,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "hdr_01.jpg"
     },
     {
-      "datei": "hdr_02_edit.jpg",
+      "datei": "2026-08-04_hdr_02_edit.jpg",
       "datum": "2026-08-04",
       "ort": "Leiben",
       "tags": [
@@ -1522,10 +1758,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "hdr_02_edit.jpg"
     },
     {
-      "datei": "hdr_03.jpg",
+      "datei": "2026-08-04_hdr_03.jpg",
       "datum": "2026-08-04",
       "ort": "Leiben",
       "tags": [
@@ -1545,10 +1782,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "hdr_03.jpg"
     },
     {
-      "datei": "IMG_5280.JPG",
+      "datei": "2026-04-26_IMG_5280.JPG",
       "datum": "2026-04-26",
       "ort": "Leiben",
       "tags": [
@@ -1566,10 +1804,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "IMG_5280.JPG"
     },
     {
-      "datei": "IMG_5316.JPG",
+      "datei": "2026-04-26_IMG_5316.JPG",
       "datum": "2026-04-26",
       "ort": "Leiben",
       "tags": [
@@ -1588,10 +1827,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "IMG_5316.JPG"
     },
     {
-      "datei": "IMG_5348.JPG",
+      "datei": "2026-04-26_IMG_5348.JPG",
       "datum": "2026-04-26",
       "ort": "Leiben",
       "tags": [
@@ -1610,10 +1850,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "IMG_5348.JPG"
     },
     {
-      "datei": "IMG_5353.JPG",
+      "datei": "2026-04-26_IMG_5353.JPG",
       "datum": "2026-04-26",
       "ort": "Leiben",
       "tags": [
@@ -1631,10 +1872,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "IMG_5353.JPG"
     },
     {
-      "datei": "IMG_5391.JPG",
+      "datei": "2026-04-26_IMG_5391.JPG",
       "datum": "2026-04-26",
       "ort": "Leiben",
       "tags": [
@@ -1652,10 +1894,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "IMG_5391.JPG"
     },
     {
-      "datei": "IMG_4736.JPG",
+      "datei": "2026-03-07_IMG_4736.JPG",
       "datum": "2026-03-07",
       "ort": "Melk",
       "tags": [
@@ -1675,10 +1918,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "IMG_4736.JPG"
     },
     {
-      "datei": "IMG_4839.JPG",
+      "datei": "2026-03-07_IMG_4839.JPG",
       "datum": "2026-03-07",
       "ort": "Melk",
       "tags": [
@@ -1698,10 +1942,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "IMG_4839.JPG"
     },
     {
-      "datei": "f27073088.jpg",
+      "datei": "2026-03-07_f27073088.jpg",
       "datum": "2026-03-07",
       "ort": "Leiben",
       "tags": [
@@ -1719,10 +1964,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "f27073088.jpg"
     },
     {
-      "datei": "f27413760.jpg",
+      "datei": "2026-03-07_f27413760.jpg",
       "datum": "2026-03-07",
       "ort": "Leiben",
       "tags": [
@@ -1740,10 +1986,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "f27413760.jpg"
     },
     {
-      "datei": "f30805824.jpg",
+      "datei": "2026-03-07_f30805824.jpg",
       "datum": "2026-03-07",
       "ort": "Leiben",
       "tags": [
@@ -1760,10 +2007,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "f30805824.jpg"
     },
     {
-      "datei": "IMG_4709.JPG",
+      "datei": "2026-03-06_IMG_4709.JPG",
       "datum": "2026-03-06",
       "ort": "Leiben",
       "tags": [
@@ -1781,10 +2029,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "IMG_4709.JPG"
     },
     {
-      "datei": "IMG_4008.JPG",
+      "datei": "2025-05-25_IMG_4008.JPG",
       "datum": "2025-05-25",
       "ort": "Melk",
       "tags": [
@@ -1807,10 +2056,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "IMG_4008.JPG"
     },
     {
-      "datei": "IMG_4010.JPG",
+      "datei": "2025-05-25_IMG_4010.JPG",
       "datum": "2025-05-25",
       "ort": "Melk",
       "tags": [
@@ -1833,10 +2083,11 @@
       },
       "kamera": "Canon EOS 2000D",
       "de": "",
-      "en": ""
+      "en": "",
+      "original": "IMG_4010.JPG"
     },
     {
-      "datei": "IMG_3920_bearbeitet.JPG",
+      "datei": "2025-05-25_IMG_3920_bearbeitet.JPG",
       "datum": "2025-05-25",
       "ort": "Leiben",
       "tags": [
@@ -1858,10 +2109,11 @@
         "blende": "f/7.1",
         "belichtung": "1/200 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_3920_bearbeitet.JPG"
     },
     {
-      "datei": "IMG_3923_bearbeitet.JPG",
+      "datei": "2025-05-25_IMG_3923_bearbeitet.JPG",
       "datum": "2025-05-25",
       "ort": "Leiben",
       "tags": [
@@ -1883,10 +2135,11 @@
         "blende": "f/6.3",
         "belichtung": "1/200 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_3923_bearbeitet.JPG"
     },
     {
-      "datei": "IMG_4005_bearbeitet.JPG",
+      "datei": "2025-05-25_IMG_4005_bearbeitet.JPG",
       "datum": "2025-05-25",
       "ort": "Melk",
       "tags": [
@@ -1910,10 +2163,11 @@
         "blende": "f/7.1",
         "belichtung": "1/250 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_4005_bearbeitet.JPG"
     },
     {
-      "datei": "IMG_4011_bearbeitet.JPG",
+      "datei": "2025-05-25_IMG_4011_bearbeitet.JPG",
       "datum": "2025-05-25",
       "ort": "Emmersdorf",
       "tags": [
@@ -1937,10 +2191,11 @@
         "blende": "f/9",
         "belichtung": "1/200 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_4011_bearbeitet.JPG"
     },
     {
-      "datei": "IMG_4014_bearbeitet.JPG",
+      "datei": "2025-05-25_IMG_4014_bearbeitet.JPG",
       "datum": "2025-05-25",
       "ort": "Melk",
       "tags": [
@@ -1963,7 +2218,8 @@
         "blende": "f/10",
         "belichtung": "1/250 s",
         "iso": "100"
-      }
+      },
+      "original": "IMG_4014_bearbeitet.JPG"
     },
     {
       "datei": "IMG_4018_bearbeitet.JPG",

@@ -9,6 +9,68 @@ Grundregel aus der README: **nur `_src/` von Hand bearbeiten**, danach
 sind Ausgabe. Wird doch einmal direkt in der Ausgabe geändert (z. B. schnell
 im Browser getestet), die Änderung nach `_src/` übernehmen und neu bauen.
 
+## 2026-12-07
+
+### Masterarbeit als neues Projekt, Studientext angepasst, KI-Hinweis
+- Neue Detailseite `_src/projects/masterarbeit-asr-llm-funk.html`
+  („Evaluating Knowledge-Based LLM Post-Correction for Automatic Speech
+  Recognition of Dialectal Fire Department Radio Communications in Lower
+  Austria“), Status laufend, Beginn 11.2026 mit Einreichung des Exposés.
+  Überblick statt Volltext: Problem, Forschungsfragen, Vorgehen
+  (Ablation, Bootstrap-Konfidenzintervalle, Entitäten-Fehlerrate), eigener
+  Datensatz (2×2: Dialekt/Hochdeutsch × Mikrofon/Funk), Wissensbasis
+  (Bezirk Melk), Zeitplan, Abgrenzung. Verweist auf die ARCTA-Seite
+- Inhalte aus dem Exposé (`Exposé_v2.1_EN.pdf`) übernommen, die PDF danach
+  aus dem Projekt gelöscht. **Bewusst nicht übernommen:** Matrikelnummer,
+  Namen der Betreuer, Literaturliste, Hypothesen im Detail
+- Zeitleiste (`_src/projects.html`): Eintrag ganz oben, verlinkt; Stand und
+  Meta-Beschreibung aktualisiert
+- Startseite, Lebenslauf: Beschreibung des Masterstudiums neu — „Akademisches
+  Masterprogramm rund um Konzeption, Design, Entwicklung und Test von
+  Systemen für die Industrie der Zukunft“ (DE/EN); Stand aktualisiert
+- Offen: Die Vorschau „Neueste Projekte“ auf der Startseite zeigt die
+  Masterarbeit noch nicht
+- `README.md`: Hinweis „KI-generierter Code“ an den Anfang gestellt
+
+### Galerie bauen ohne vollständiges `originals/`
+- Anlass: frischer Clone, `originals/` fehlt auf diesem Rechner. Bisher hätte
+  `build-gallery.py` dann alle Einträge ohne Originaldatei als verwaist aus
+  `photos.json` gelöscht — beim Hinzufügen neuer Bilder wären alle 82
+  bisherigen Fotos samt Tags aus der Galerie verschwunden
+- Jetzt: Einträge ohne Original bleiben, solange `thumb/` und `large/`
+  vorhanden sind; ihr `exif`-Block wird nicht angefasst. Gelöscht wird nur,
+  wenn auch die Ableitungen fehlen (passt zu „Bild entfernen“ in
+  `tag-photos.py`, das die Ableitungen mitlöscht). Fehlender Ordner
+  `originals/` ist kein Abbruchgrund mehr
+- Geprüft: Lauf ohne `originals/` ändert weder `photos.json` noch
+  `_src/gallery.html`; in einer Kopie ein Testbild ergänzt → 83 Bilder
+- Hinweis: Die Originale liegen nicht auf diesem Rechner — Backup prüfen
+
+### Eindeutige Dateinamen beim Hinzufügen von Bildern
+- Anlass: Die Kamera nummeriert `IMG_0000` … und wiederholt Namen. Bisher
+  wurde ein gleichnamiges Bild übersprungen — oder, ohne Originale auf dem
+  Rechner, hätte es das veröffentlichte Bild samt Tags ersetzt
+- `tools/tag-photos.py`, „Bilder hinzufügen …“: neuer Name
+  `YYYY-MM-DD_<alter Name>` (Aufnahmedatum aus EXIF `DateTimeOriginal`, sonst
+  `DateTime`, sonst Dateidatum), bei Kollision `_2`, `_3` … Belegte Namen
+  aus `originals/` (inkl. `_ausgeblendet/`), `photos.json`, `thumb/`, `large/`.
+  Hat ein Name schon ein Datum vorne, kommt keins dazu
+- Exakte Duplikate (SHA-256) gegen `originals/` und innerhalb der Auswahl
+  werden übersprungen
+- Hilfsfunktionen liegen in `tools/dateinamen.py` (auch für das Skript unten)
+- Ursprünglicher Kameraname bleibt in `photos.json` im neuen Feld
+  `"original"`; das Werkzeug legt den Eintrag dafür schon beim Hinzufügen an
+  und zeigt „(Original: IMG_0001.JPG)“ neben dem Dateinamen.
+  `build-gallery.py` setzt `"original"` auch bei von Hand nach `originals/`
+  kopierten Bildern
+- Bestand umbenennen: `tools/rename-photos.py` (ohne Option nur Vorschau,
+  `--ausfuehren` benennt `photos.json`-Eintrag, `thumb/`, `large/` und ggf.
+  das Original um und baut danach Galerie und Seiten). Datum aus `datum`,
+  sonst `exif.datum`; Bilder ohne Datum bleiben unverändert
+- **Ausgeführt:** 87 von 88 Bildern umbenannt (inkl. 6 neuer vom 11.10.2026),
+  alle mit `"original"`. Offen: `IMG_4018_bearbeitet.JPG` hat kein Datum —
+  Datum eintragen, dann `rename-photos.py --ausfuehren` erneut
+
 ## 2026-10-08
 
 ### Datenschutzerklärung geprüft, Fehler im Build-Skript behoben

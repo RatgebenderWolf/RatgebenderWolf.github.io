@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Masterarbeit — Wissensbasierte LLM-Nachkorrektur für Feuerwehrfunk im Dialekt | Ralf Hörhager</title>
+<meta name="description" content="Masterarbeit: Wie stark verbessert eine LLM-Nachkorrektur mit Wissensbasis die Spracherkennung von dialektbehaftetem Feuerwehrfunk in Niederösterreich? Kontrolliertes Experiment mit eigenem Datensatz.">
+<meta name="author" content="Ralf Hörhager">
+<link rel="canonical" href="https://ralfhoerhager.com/projects/masterarbeit-asr-llm-funk.html">
+<link rel="alternate" hreflang="de" href="https://ralfhoerhager.com/projects/masterarbeit-asr-llm-funk.html">
+<link rel="alternate" hreflang="en" href="https://ralfhoerhager.com/en/projects/masterarbeit-asr-llm-funk.html">
+<link rel="alternate" hreflang="x-default" href="https://ralfhoerhager.com/projects/masterarbeit-asr-llm-funk.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Masterarbeit — Wissensbasierte LLM-Nachkorrektur für Feuerwehrfunk im Dialekt">
+<meta property="og:description" content="Funkübertragung, Dialekt und Wissensbasis — was beeinflusst die Wortfehlerrate der Spracherkennung im Feuerwehrfunk?">
+<meta property="og:url" content="https://ralfhoerhager.com/projects/masterarbeit-asr-llm-funk.html">
+<meta property="og:image" content="https://ralfhoerhager.com/images/profile.jpg">
+<meta property="og:locale" content="de_AT">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Zum Inhalt springen</a>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="Hauptnavigation">
+    <a href="/" class="nav-brand">Ralf Hörhager</a>
+    <ul class="nav-links">
+      <li><a href="/">Start</a></li>
+      <li><a href="/projects.html" class="active">Projekte</a></li>
+      <li><a href="/gallery.html">Galerie</a></li>
+      <li><a href="/#kontakt">Kontakt</a></li>
+    </ul>
+    <div class="lang-toggle" aria-label="Sprache / Language">
+      <span aria-current="true">DE</span>
+      <a href="/en/projects/masterarbeit-asr-llm-funk.html" hreflang="en" lang="en" aria-label="English">EN</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+<section class="detail-top">
+  <div class="wrap detail-hero">
+    <a href="/projects.html" class="back-link">← Zurück zur Zeitleiste</a>
+    <p class="eyebrow">Masterprojekt — Masterarbeit</p>
+    <h1>Evaluating Knowledge-Based LLM Post-Correction for Automatic Speech Recognition of Dialectal Fire Department Radio Communications in Lower Austria</h1>
+    <div class="detail-meta">
+      <span class="status ongoing">Laufend</span>
+      <span class="when mono">11.2026 — laufend</span>
+    </div>
+  </div>
+</section>
+
+<section class="detail-main">
+  <div class="wrap">
+    <div class="detail-body">
+
+      <p class="eyebrow">Worum es geht</p>
+      <p>
+        Die Masterarbeit beschäftigt sich mit der automatischen Transkription von Feuerwehrfunk. Frei verfügbare Spracherkenner wie Whisper liefern bei Hochdeutsch inzwischen gute Ergebnisse — bei starkem Dialekt steigt die Wortfehlerrate (WER) jedoch deutlich an. Im Funkverkehr kommen weitere Hürden dazu: schlechte Akustik des Funkkanals, Fachbegriffe, Rufnamen und sehr kurze Funksprüche.
+        
+      </p>
+      <p>
+        Ein verbreiteter Ansatz, solche Fehler ohne Neutraining des Spracherkenners zu verringern, ist die Nachkorrektur des Transkripts durch ein großes Sprachmodell (LLM). Die Arbeit untersucht, wie viel diese Nachkorrektur bei dialektbehaftetem Funkverkehr in Niederösterreich tatsächlich bringt — und ob eine <strong>Wissensbasis</strong> mit Rufnamen, Fahrzeugbezeichnungen und Ortsnamen den Effekt zusätzlich verstärkt. Für deutschsprachigen Dialektfunk mit Rufnamen und lokalen Ortsnamen wurde diese Frage in der gesichteten Literatur bisher nicht untersucht.
+        
+      </p>
+
+      <p class="eyebrow">Forschungsfragen</p>
+      <ul>
+        <li><strong>Funkübertragung:</strong> Um wie viel erhöht die Übertragung über Funk die WER gegenüber derselben Aufnahme per Mikrofon?</li>
+        <li><strong>Nachkorrektur und Wissensbasis:</strong> Wie unterscheidet sich die WER zwischen reiner Spracherkennung, LLM-Nachkorrektur ohne und LLM-Nachkorrektur mit Wissensbasis?</li>
+        <li><strong>Dialekt:</strong> Wie unterscheidet sich die WER zwischen Funksprüchen im Dialekt und auf Hochdeutsch — bei gleichem Inhalt und gleicher Sprecherin bzw. gleichem Sprecher?</li>
+      </ul>
+
+      <p class="eyebrow">Vorgehen</p>
+      <p>
+        Die Arbeit folgt dem Ansatz der Design Science Research: Das in den vorangegangenen Masterprojekten entwickelte System <a href="/projects/arcta-funkprotokoll.html">ARCTA</a> wird in einem kontrollierten Experiment mit festem Testmaterial evaluiert. Für die Frage nach Nachkorrektur und Wissensbasis werden einzelne Komponenten gezielt ein- und ausgeschaltet (Ablationsstudie); für Funkkanal und Dialekt wird jeweils nur die Eingangsbedingung verändert. Weil alles andere gleich bleibt, lassen sich Unterschiede in der WER genau dieser einen Variable zuordnen. Die statistische Absicherung erfolgt über gepaarte Bootstrap-Konfidenzintervalle.
+        
+      </p>
+      <p>
+        Neben der WER wird eine <strong>Entitäten-Fehlerrate</strong> ausgewiesen: der Anteil der Rufnamen und Ortsnamen, die nicht exakt wiedergegeben werden. Gerade bei seltenen Eigennamen geht der Beitrag einer Wissensbasis in der Gesamt-WER sonst leicht unter.
+        
+      </p>
+
+      <p class="eyebrow">Eigener Datensatz</p>
+      <p>
+        Da keine geeigneten realen Daten verfügbar sind, entsteht ein eigener Datensatz auf Basis von Funkübungsskripten, teils angelehnt an echte Einsatz- und Übungsvorlagen. Sechs bis zehn Sprecherinnen und Sprecher unterschiedlichen Alters sprechen rund zwölf Szenarien — etwa einen vollständigen Feuerwehreinsatz — jeweils einmal auf Hochdeutsch und einmal im eigenen niederösterreichischen Dialekt. Gefunkt wird mit PMR446-Handfunkgeräten; das übertragene Signal nimmt ein Software Defined Radio (SDR) auf, gleichzeitig zeichnet ein Mikrofon das Referenzsignal auf.
+        
+      </p>
+
+      <div class="figures">
+        <div>
+          <span class="num">~12</span>
+          <span class="label">Szenarien</span>
+        </div>
+        <div>
+          <span class="num">6–10</span>
+          <span class="label">Sprecher:innen</span>
+        </div>
+        <div>
+          <span class="num">4</span>
+          <span class="label">Aufnahmen je Szenario</span>
+        </div>
+        <div>
+          <span class="num">~10.000</span>
+          <span class="label">Wörter gesamt</span>
+        </div>
+      </div>
+
+      <div class="table-scroll">
+        <table class="data-table">
+          <caption>Vier Aufnahmen je Szenario aus der Kombination von Sprachvarietät und Übertragungskanal.</caption>
+          <thead>
+            <tr>
+              <th scope="col"></th>
+              <th scope="col">Mikrofon</th>
+              <th scope="col">Funk</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Hochdeutsch</th><td>Hochdeutsch / Mikrofon</td><td>Hochdeutsch / Funk</td></tr>
+            <tr><th scope="row">Dialekt</th><td>Dialekt / Mikrofon</td><td>Dialekt / Funk</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        Diese gepaarte Anordnung — gleicher Inhalt, gleiche Sprecher, einmal Dialekt und einmal Hochdeutsch, einmal Mikrofon und einmal Funk — erlaubt es, die Einflüsse von Akustik und Dialekt getrennt zu betrachten. Als Referenz dient je Aufnahme ein manuell erstelltes, hochdeutsches Transkript; gemessen wird also, wie gut das System Gesprochenes in normiertes Hochdeutsch überführt, nicht die wortgetreue Wiedergabe des Dialekts.
+        
+      </p>
+
+      <p class="eyebrow">Wissensbasis</p>
+      <p>
+        Die Wissensbasis wird aus öffentlichen Quellen zusammengestellt und ist unabhängig von den Testskripten. Sie umfasst alle Feuerwehren des Bezirksfeuerwehrkommandos Melk samt Betriebsfeuerwehren, alle Ortschaften des Bezirks, rund 20 allgemeine Fahrzeug-Rufnamen (z. B. „Tank“, „Pumpe“, „Kommando“), organisationsübergreifende Rufnamen sowie Verfahrensregeln aus der niederösterreichischen Funkordnung. Da sich Rufnamen aus Fahrzeug und Ort zusammensetzen (z. B. „Tank Leiben“), deckt sie implizit weit mehr Rufnamen ab, als in den Szenarien vorkommen. Vor der Auswertung wird sie eingefroren und danach nicht mehr an die Ergebnisse angepasst.
+        
+      </p>
+
+      <p class="eyebrow">Zeitplan</p>
+      <ul>
+        <li><strong>11.2026</strong> — Exposé eingereicht und genehmigt</li>
+        <li><strong>12.2026</strong> — Werkzeug zur Datenerhebung</li>
+        <li><strong>02.2027</strong> — Aufnahmen und Referenztranskripte abgeschlossen</li>
+        <li><strong>03.2027</strong> — Inferenz, WER-Berechnung und statistische Auswertung</li>
+        <li><strong>05.2027</strong> — Abgabe der Masterarbeit</li>
+        <li><strong>06.2027</strong> — Masterprüfung</li>
+      </ul>
+
+      <p class="eyebrow">Abgrenzung</p>
+      <p>
+        Kein Training oder Fine-Tuning von Spracherkennern, keine Echtzeitverarbeitung, kein Anspruch auf Gültigkeit im realen Einsatzbetrieb und keine Nutzerstudie. Aufgenommen werden ausschließlich konstruierte Inhalte, keine echten Einsatzdaten.
+        
+      </p>
+
+      <ul class="spec-list">
+        <li><span class="spec-key" lang="de">Typ</span><span>Masterarbeit — Interactive Technologies, USTP St. Pölten</span></li>
+        <li><span class="spec-key" lang="de">Zeitraum</span><span>11.2026 — voraussichtlich 06.2027</span></li>
+        <li><span class="spec-key" lang="de">Bereich</span><span>Automatische Spracherkennung (ASR), Large Language Models, BOS-/Feuerwehrfunk</span></li>
+        <li><span class="spec-key" lang="de">Methode</span><span>Design Science Research, kontrolliertes Experiment, Ablationsstudie</span></li>
+        <li><span class="spec-key" lang="de">Werkzeuge</span><span>ARCTA, Whisper, Ollama, PMR446-Funkgeräte, SDR-Empfänger</span></li>
+        <li><span class="spec-key" lang="de">Status</span><span>Laufend</span></li>
+        <li><span class="spec-key" lang="de">Zuletzt aktualisiert</span><span><time datetime="2026-12-07">07.12.2026</time></span></li>
+      </ul>
+    </div>
+
+    <div class="detail-nav">
+      <a href="/projects.html">← Alle Projekte</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-grid">
+    <span class="footer-note">© 2026 Ralf Hörhager</span>
+    <ul class="footer-links">
+      <li><a href="/">Start</a></li>
+      <li><a href="/projects.html">Projekte</a></li>
+      <li><a href="/#kontakt">Kontakt</a></li>
+      <li><a href="/gallery.html">Galerie</a></li>
+      <li><a href="https://github.com/RatgebenderWolf" rel="me noopener">GitHub</a></li>
+    </ul>
+  </div>
+  <div class="wrap footer-legal">
+    <a href="/impressum.html">Impressum</a>
+    <a href="/datenschutz.html">Datenschutz</a>
+    <span class="footer-updated">Zuletzt aktualisiert <time datetime="2026-12-07">07.12.2026</time></span>
+  </div>
+</footer>
+
+</body>
+</html>

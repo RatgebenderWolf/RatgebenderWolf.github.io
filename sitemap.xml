@@ -57,4 +57,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ralfhoerhager.com/projects/arcta-funkprotokoll.html"/>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://ralfhoerhager.com/projects/masterarbeit-asr-llm-funk.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ralfhoerhager.com/projects/masterarbeit-asr-llm-funk.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ralfhoerhager.com/en/projects/masterarbeit-asr-llm-funk.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ralfhoerhager.com/projects/masterarbeit-asr-llm-funk.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ralfhoerhager.com/en/projects/masterarbeit-asr-llm-funk.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ralfhoerhager.com/projects/masterarbeit-asr-llm-funk.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ralfhoerhager.com/en/projects/masterarbeit-asr-llm-funk.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ralfhoerhager.com/projects/masterarbeit-asr-llm-funk.html"/>
+    <priority>0.7</priority>
+  </url>
 </urlset>

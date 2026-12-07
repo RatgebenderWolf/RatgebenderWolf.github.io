@@ -37,6 +37,7 @@ import webbrowser
 from tkinter import ttk, messagebox, filedialog
 
 import ki_tags
+from dateinamen import vergebene_staemme, eindeutiger_name, datei_hash
 
 try:
     from PIL import Image, ImageTk
@@ -314,7 +315,9 @@ class Tagger(tk.Tk):
             self.lbl_bild.config(image="", text="(keine Vorschau —\nbuild-gallery.py laufen lassen)",
                                  width=60, height=20, fg=INK_SOFT)
 
-        self.lbl_datei.config(text=p["datei"])
+        orig = p.get("original")
+        self.lbl_datei.config(text=p["datei"] + (f"   (Original: {orig})"
+                                                 if orig and orig != p["datei"] else ""))
         ex = p.get("exif", {})
         teile = [ex.get(k, "") for k in ("objektiv", "brennweite", "blende", "belichtung")]
         if ex.get("iso"):
@@ -1124,23 +1127,42 @@ class Tagger(tk.Tk):
         if not wahl:
             return
         os.makedirs(ORIG, exist_ok=True)
-        vorhanden = {os.path.splitext(f)[0] for f in os.listdir(ORIG)}
-        kopiert, uebersprungen = [], []
+        belegt = vergebene_staemme(self.alle)
+        # Doppelt ausgewaehlte bzw. schon vorhandene Originale am Inhalt erkennen
+        # (nur moeglich, soweit die Originale auf diesem Rechner liegen)
+        bekannt = {}
+        for ordner in (ORIG, os.path.join(ORIG, AUSGEBLENDET)):
+            if os.path.isdir(ordner):
+                for f in os.listdir(ordner):
+                    pfad = os.path.join(ordner, f)
+                    if os.path.isfile(pfad) and f.lower().endswith(BILDTYPEN):
+                        bekannt[datei_hash(pfad)] = f
+        kopiert, umbenannt, uebersprungen = [], [], []
         for quelle in wahl:
             name = os.path.basename(quelle)
             if not name.lower().endswith(BILDTYPEN):
                 uebersprungen.append(f"{name}  (kein unterstütztes Format)")
-            elif os.path.splitext(name)[0] in vorhanden:
-                # gleicher Stamm hiesse fuer build-gallery.py: dieses Bild ersetzen
-                uebersprungen.append(f"{name}  (gleichnamiges Bild gibt es schon)")
-            else:
-                shutil.copy2(quelle, os.path.join(ORIG, name))
-                vorhanden.add(os.path.splitext(name)[0])
-                kopiert.append(name)
+                continue
+            h = datei_hash(quelle)
+            if h in bekannt:
+                uebersprungen.append(f"{name}  (dasselbe Bild liegt schon als {bekannt[h]} vor)")
+                continue
+            ziel = eindeutiger_name(quelle, belegt)
+            shutil.copy2(quelle, os.path.join(ORIG, ziel))
+            belegt.add(os.path.splitext(ziel)[0])
+            bekannt[h] = ziel
+            kopiert.append(ziel)
+            # Eintrag gleich anlegen, damit der Kameraname erhalten bleibt;
+            # build-gallery.py ergaenzt EXIF, Datum und Kamera
+            self.alle.append({"datei": ziel, "original": name, "datum": "", "ort": "",
+                              "tags": [], "kamera": "", "de": "", "en": "", "exif": {}})
+            self.schmutzig = True
+            umbenannt.append(f"{name}  →  {ziel}")
         if uebersprungen:
             messagebox.showwarning("Nicht übernommen", "\n".join(uebersprungen))
         if not kopiert:
             return
+        print("Bilder hinzugefügt:\n  " + "\n  ".join(umbenannt))
 
         def danach(ok):
             if not ok:

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-en="Master's thesis — knowledge-based LLM post-correction for dialectal fire service radio | Ralf Hörhager">Masterarbeit — Wissensbasierte LLM-Nachkorrektur für Feuerwehrfunk im Dialekt | Ralf Hörhager</title>
+<meta name="description" content="Masterarbeit: Wie stark verbessert eine LLM-Nachkorrektur mit Wissensbasis die Spracherkennung von dialektbehaftetem Feuerwehrfunk in Niederösterreich? Kontrolliertes Experiment mit eigenem Datensatz." data-en="Master's thesis: how much does knowledge-based LLM post-correction improve speech recognition of dialectal fire service radio in Lower Austria? A controlled experiment on a purpose-built dataset.">
+<meta name="author" content="Ralf Hörhager">
+<link rel="canonical" href="https://ralfhoerhager.com/projects/masterarbeit-asr-llm-funk.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Masterarbeit — Wissensbasierte LLM-Nachkorrektur für Feuerwehrfunk im Dialekt" data-en="Master's thesis — knowledge-based LLM post-correction for dialectal fire service radio">
+<meta property="og:description" content="Funkübertragung, Dialekt und Wissensbasis — was beeinflusst die Wortfehlerrate der Spracherkennung im Feuerwehrfunk?" data-en="Radio channel, dialect and knowledge base — what drives the word error rate of speech recognition on fire service radio?">
+<meta property="og:url" content="https://ralfhoerhager.com/projects/masterarbeit-asr-llm-funk.html">
+<meta property="og:image" content="https://ralfhoerhager.com/images/profile.jpg">
+<meta property="og:locale" content="de_AT">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts.css">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link"><span class="lang-de" lang="de">Zum Inhalt springen</span><span class="lang-en" lang="en">Skip to content</span></a>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="Hauptnavigation">
+    <a href="../index.html" class="nav-brand">Ralf Hörhager</a>
+    <ul class="nav-links">
+      <li><a href="../index.html"><span class="lang-de" lang="de">Start</span><span class="lang-en" lang="en">Home</span></a></li>
+      <li><a href="../projects.html" class="active"><span class="lang-de" lang="de">Projekte</span><span class="lang-en" lang="en">Projects</span></a></li>
+      <li><a href="../gallery.html"><span class="lang-de" lang="de">Galerie</span><span class="lang-en" lang="en">Gallery</span></a></li>
+      <li><a href="../index.html#kontakt"><span class="lang-de" lang="de">Kontakt</span><span class="lang-en" lang="en">Contact</span></a></li>
+    </ul>
+    <div class="lang-toggle" role="group" aria-label="Sprache / Language">
+      <button type="button" data-lang="de" aria-pressed="true" aria-label="Deutsch">DE</button>
+      <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+<section class="detail-top">
+  <div class="wrap detail-hero">
+    <a href="../projects.html" class="back-link">← <span class="lang-de" lang="de">Zurück zur Zeitleiste</span><span class="lang-en" lang="en">Back to timeline</span></a>
+    <p class="eyebrow"><span class="lang-de" lang="de">Masterprojekt — Masterarbeit</span><span class="lang-en" lang="en">Master's project — master's thesis</span></p>
+    <h1>Evaluating Knowledge-Based LLM Post-Correction for Automatic Speech Recognition of Dialectal Fire Department Radio Communications in Lower Austria</h1>
+    <div class="detail-meta">
+      <span class="status ongoing"><span class="lang-de" lang="de">Laufend</span><span class="lang-en" lang="en">Ongoing</span></span>
+      <span class="when mono"><span class="lang-de" lang="de">11.2026 — laufend</span><span class="lang-en" lang="en">11.2026 — present</span></span>
+    </div>
+  </div>
+</section>
+
+<section class="detail-main">
+  <div class="wrap">
+    <div class="detail-body">
+
+      <p class="eyebrow"><span class="lang-de" lang="de">Worum es geht</span><span class="lang-en" lang="en">About</span></p>
+      <p>
+        <span class="lang-de" lang="de">Die Masterarbeit beschäftigt sich mit der automatischen Transkription von Feuerwehrfunk. Frei verfügbare Spracherkenner wie Whisper liefern bei Hochdeutsch inzwischen gute Ergebnisse — bei starkem Dialekt steigt die Wortfehlerrate (WER) jedoch deutlich an. Im Funkverkehr kommen weitere Hürden dazu: schlechte Akustik des Funkkanals, Fachbegriffe, Rufnamen und sehr kurze Funksprüche.</span>
+        <span class="lang-en" lang="en">The master's thesis deals with the automatic transcription of fire service radio. Freely available speech recognisers such as Whisper now deliver good results on standard German — but with strong dialect the word error rate (WER) rises sharply. Radio traffic adds further hurdles: the poor acoustics of the radio channel, technical terminology, call signs and very short transmissions.</span>
+      </p>
+      <p>
+        <span class="lang-de" lang="de">Ein verbreiteter Ansatz, solche Fehler ohne Neutraining des Spracherkenners zu verringern, ist die Nachkorrektur des Transkripts durch ein großes Sprachmodell (LLM). Die Arbeit untersucht, wie viel diese Nachkorrektur bei dialektbehaftetem Funkverkehr in Niederösterreich tatsächlich bringt — und ob eine <strong>Wissensbasis</strong> mit Rufnamen, Fahrzeugbezeichnungen und Ortsnamen den Effekt zusätzlich verstärkt. Für deutschsprachigen Dialektfunk mit Rufnamen und lokalen Ortsnamen wurde diese Frage in der gesichteten Literatur bisher nicht untersucht.</span>
+        <span class="lang-en" lang="en">A common way to reduce such errors without retraining the speech recogniser is to post-correct the transcript with a large language model (LLM). The thesis investigates how much this post-correction actually achieves on dialectal radio traffic in Lower Austria — and whether a <strong>knowledge base</strong> of call signs, vehicle designations and place names strengthens the effect further. In the literature reviewed, this question has not yet been examined for German-language dialectal radio with call signs and local place names.</span>
+      </p>
+
+      <p class="eyebrow"><span class="lang-de" lang="de">Forschungsfragen</span><span class="lang-en" lang="en">Research questions</span></p>
+      <ul>
+        <li><span class="lang-de" lang="de"><strong>Funkübertragung:</strong> Um wie viel erhöht die Übertragung über Funk die WER gegenüber derselben Aufnahme per Mikrofon?</span><span class="lang-en" lang="en"><strong>Radio transmission:</strong> how much does transmission over radio increase the WER compared with the same recording made with a microphone?</span></li>
+        <li><span class="lang-de" lang="de"><strong>Nachkorrektur und Wissensbasis:</strong> Wie unterscheidet sich die WER zwischen reiner Spracherkennung, LLM-Nachkorrektur ohne und LLM-Nachkorrektur mit Wissensbasis?</span><span class="lang-en" lang="en"><strong>Post-correction and knowledge base:</strong> how does the WER differ between speech recognition alone, LLM post-correction without and LLM post-correction with a knowledge base?</span></li>
+        <li><span class="lang-de" lang="de"><strong>Dialekt:</strong> Wie unterscheidet sich die WER zwischen Funksprüchen im Dialekt und auf Hochdeutsch — bei gleichem Inhalt und gleicher Sprecherin bzw. gleichem Sprecher?</span><span class="lang-en" lang="en"><strong>Dialect:</strong> how does the WER differ between transmissions spoken in dialect and in standard German — with identical content and the same speaker?</span></li>
+      </ul>
+
+      <p class="eyebrow"><span class="lang-de" lang="de">Vorgehen</span><span class="lang-en" lang="en">Approach</span></p>
+      <p>
+        <span class="lang-de" lang="de">Die Arbeit folgt dem Ansatz der Design Science Research: Das in den vorangegangenen Masterprojekten entwickelte System <a href="arcta-funkprotokoll.html">ARCTA</a> wird in einem kontrollierten Experiment mit festem Testmaterial evaluiert. Für die Frage nach Nachkorrektur und Wissensbasis werden einzelne Komponenten gezielt ein- und ausgeschaltet (Ablationsstudie); für Funkkanal und Dialekt wird jeweils nur die Eingangsbedingung verändert. Weil alles andere gleich bleibt, lassen sich Unterschiede in der WER genau dieser einen Variable zuordnen. Die statistische Absicherung erfolgt über gepaarte Bootstrap-Konfidenzintervalle.</span>
+        <span class="lang-en" lang="en">The thesis follows a design science research approach: the <a href="arcta-funkprotokoll.html">ARCTA</a> system developed in the preceding master's projects is evaluated in a controlled experiment on fixed test material. For the question on post-correction and the knowledge base, individual components are switched on and off (an ablation study); for radio channel and dialect, only the input condition is varied. Because everything else stays the same, differences in WER can be attributed to that one variable. Statistical significance is assessed with paired bootstrap confidence intervals.</span>
+      </p>
+      <p>
+        <span class="lang-de" lang="de">Neben der WER wird eine <strong>Entitäten-Fehlerrate</strong> ausgewiesen: der Anteil der Rufnamen und Ortsnamen, die nicht exakt wiedergegeben werden. Gerade bei seltenen Eigennamen geht der Beitrag einer Wissensbasis in der Gesamt-WER sonst leicht unter.</span>
+        <span class="lang-en" lang="en">Alongside the WER, an <strong>entity error rate</strong> is reported: the share of call signs and place names that are not reproduced exactly. Especially for rare proper nouns, the contribution of a knowledge base would otherwise easily get lost in the overall WER.</span>
+      </p>
+
+      <p class="eyebrow"><span class="lang-de" lang="de">Eigener Datensatz</span><span class="lang-en" lang="en">Purpose-built dataset</span></p>
+      <p>
+        <span class="lang-de" lang="de">Da keine geeigneten realen Daten verfügbar sind, entsteht ein eigener Datensatz auf Basis von Funkübungsskripten, teils angelehnt an echte Einsatz- und Übungsvorlagen. Sechs bis zehn Sprecherinnen und Sprecher unterschiedlichen Alters sprechen rund zwölf Szenarien — etwa einen vollständigen Feuerwehreinsatz — jeweils einmal auf Hochdeutsch und einmal im eigenen niederösterreichischen Dialekt. Gefunkt wird mit PMR446-Handfunkgeräten; das übertragene Signal nimmt ein Software Defined Radio (SDR) auf, gleichzeitig zeichnet ein Mikrofon das Referenzsignal auf.</span>
+        <span class="lang-en" lang="en">Since no suitable real-world data is available, a custom dataset is being built from radio training scripts, some of them based on real operational and training templates. Six to ten speakers of different ages record around twelve scenarios — for example a complete fire service operation — once in standard German and once in their own Lower Austrian dialect. Transmissions are made with PMR446 handheld radios; a software defined radio (SDR) captures the transmitted signal while a microphone records the reference signal at the same time.</span>
+      </p>
+
+      <div class="figures">
+        <div>
+          <span class="num">~12</span>
+          <span class="label"><span class="lang-de" lang="de">Szenarien</span><span class="lang-en" lang="en">Scenarios</span></span>
+        </div>
+        <div>
+          <span class="num">6–10</span>
+          <span class="label"><span class="lang-de" lang="de">Sprecher:innen</span><span class="lang-en" lang="en">Speakers</span></span>
+        </div>
+        <div>
+          <span class="num">4</span>
+          <span class="label"><span class="lang-de" lang="de">Aufnahmen je Szenario</span><span class="lang-en" lang="en">Recordings per scenario</span></span>
+        </div>
+        <div>
+          <span class="num">~10.000</span>
+          <span class="label"><span class="lang-de" lang="de">Wörter gesamt</span><span class="lang-en" lang="en">Words in total</span></span>
+        </div>
+      </div>
+
+      <div class="table-scroll">
+        <table class="data-table">
+          <caption><span class="lang-de" lang="de">Vier Aufnahmen je Szenario aus der Kombination von Sprachvarietät und Übertragungskanal.</span><span class="lang-en" lang="en">Four recordings per scenario, from combining language variety and transmission channel.</span></caption>
+          <thead>
+            <tr>
+              <th scope="col"></th>
+              <th scope="col"><span class="lang-de" lang="de">Mikrofon</span><span class="lang-en" lang="en">Microphone</span></th>
+              <th scope="col"><span class="lang-de" lang="de">Funk</span><span class="lang-en" lang="en">Radio</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><span class="lang-de" lang="de">Hochdeutsch</span><span class="lang-en" lang="en">Standard German</span></th><td><span class="lang-de" lang="de">Hochdeutsch / Mikrofon</span><span class="lang-en" lang="en">Standard / microphone</span></td><td><span class="lang-de" lang="de">Hochdeutsch / Funk</span><span class="lang-en" lang="en">Standard / radio</span></td></tr>
+            <tr><th scope="row"><span class="lang-de" lang="de">Dialekt</span><span class="lang-en" lang="en">Dialect</span></th><td><span class="lang-de" lang="de">Dialekt / Mikrofon</span><span class="lang-en" lang="en">Dialect / microphone</span></td><td><span class="lang-de" lang="de">Dialekt / Funk</span><span class="lang-en" lang="en">Dialect / radio</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        <span class="lang-de" lang="de">Diese gepaarte Anordnung — gleicher Inhalt, gleiche Sprecher, einmal Dialekt und einmal Hochdeutsch, einmal Mikrofon und einmal Funk — erlaubt es, die Einflüsse von Akustik und Dialekt getrennt zu betrachten. Als Referenz dient je Aufnahme ein manuell erstelltes, hochdeutsches Transkript; gemessen wird also, wie gut das System Gesprochenes in normiertes Hochdeutsch überführt, nicht die wortgetreue Wiedergabe des Dialekts.</span>
+        <span class="lang-en" lang="en">This paired setup — same content, same speakers, once in dialect and once in standard German, once via microphone and once via radio — makes it possible to examine the effects of acoustics and dialect separately. Each recording has a manually produced standard-German reference transcript, so what is measured is how well the system turns speech into normalised standard German, not how faithfully it reproduces the dialect word for word.</span>
+      </p>
+
+      <p class="eyebrow"><span class="lang-de" lang="de">Wissensbasis</span><span class="lang-en" lang="en">Knowledge base</span></p>
+      <p>
+        <span class="lang-de" lang="de">Die Wissensbasis wird aus öffentlichen Quellen zusammengestellt und ist unabhängig von den Testskripten. Sie umfasst alle Feuerwehren des Bezirksfeuerwehrkommandos Melk samt Betriebsfeuerwehren, alle Ortschaften des Bezirks, rund 20 allgemeine Fahrzeug-Rufnamen (z. B. „Tank“, „Pumpe“, „Kommando“), organisationsübergreifende Rufnamen sowie Verfahrensregeln aus der niederösterreichischen Funkordnung. Da sich Rufnamen aus Fahrzeug und Ort zusammensetzen (z. B. „Tank Leiben“), deckt sie implizit weit mehr Rufnamen ab, als in den Szenarien vorkommen. Vor der Auswertung wird sie eingefroren und danach nicht mehr an die Ergebnisse angepasst.</span>
+        <span class="lang-en" lang="en">The knowledge base is compiled from public sources and is independent of the test scripts. It covers all fire departments under the Melk district fire command including corporate fire departments, every locality in the district, around 20 generic vehicle call signs (e.g. "Tank", "Pumpe", "Kommando"), cross-organisational call signs and procedural rules from the Lower Austrian radio regulations. Because call signs combine a vehicle and a place (e.g. "Tank Leiben"), it implicitly covers far more call signs than appear in the scenarios. It is frozen before the evaluation and not adjusted to the results afterwards.</span>
+      </p>
+
+      <p class="eyebrow"><span class="lang-de" lang="de">Zeitplan</span><span class="lang-en" lang="en">Schedule</span></p>
+      <ul>
+        <li><span class="lang-de" lang="de"><strong>11.2026</strong> — Exposé eingereicht und genehmigt</span><span class="lang-en" lang="en"><strong>11.2026</strong> — proposal submitted and approved</span></li>
+        <li><span class="lang-de" lang="de"><strong>12.2026</strong> — Werkzeug zur Datenerhebung</span><span class="lang-en" lang="en"><strong>12.2026</strong> — data collection tool</span></li>
+        <li><span class="lang-de" lang="de"><strong>02.2027</strong> — Aufnahmen und Referenztranskripte abgeschlossen</span><span class="lang-en" lang="en"><strong>02.2027</strong> — recordings and reference transcripts completed</span></li>
+        <li><span class="lang-de" lang="de"><strong>03.2027</strong> — Inferenz, WER-Berechnung und statistische Auswertung</span><span class="lang-en" lang="en"><strong>03.2027</strong> — inference, WER calculation and statistical analysis</span></li>
+        <li><span class="lang-de" lang="de"><strong>05.2027</strong> — Abgabe der Masterarbeit</span><span class="lang-en" lang="en"><strong>05.2027</strong> — submission of the thesis</span></li>
+        <li><span class="lang-de" lang="de"><strong>06.2027</strong> — Masterprüfung</span><span class="lang-en" lang="en"><strong>06.2027</strong> — master's examination</span></li>
+      </ul>
+
+      <p class="eyebrow"><span class="lang-de" lang="de">Abgrenzung</span><span class="lang-en" lang="en">Scope</span></p>
+      <p>
+        <span class="lang-de" lang="de">Kein Training oder Fine-Tuning von Spracherkennern, keine Echtzeitverarbeitung, kein Anspruch auf Gültigkeit im realen Einsatzbetrieb und keine Nutzerstudie. Aufgenommen werden ausschließlich konstruierte Inhalte, keine echten Einsatzdaten.</span>
+        <span class="lang-en" lang="en">No training or fine-tuning of speech recognisers, no real-time processing, no claim to validity in real operations and no user study. Only constructed content is recorded, no real operational data.</span>
+      </p>
+
+      <ul class="spec-list">
+        <li><span class="spec-key lang-de" lang="de">Typ</span><span class="spec-key lang-en" lang="en">Type</span><span><span class="lang-de" lang="de">Masterarbeit — Interactive Technologies, USTP St. Pölten</span><span class="lang-en" lang="en">Master's thesis — Interactive Technologies, St. Pölten UAS</span></span></li>
+        <li><span class="spec-key lang-de" lang="de">Zeitraum</span><span class="spec-key lang-en" lang="en">Period</span><span><span class="lang-de" lang="de">11.2026 — voraussichtlich 06.2027</span><span class="lang-en" lang="en">11.2026 — expected 06.2027</span></span></li>
+        <li><span class="spec-key lang-de" lang="de">Bereich</span><span class="spec-key lang-en" lang="en">Field</span><span><span class="lang-de" lang="de">Automatische Spracherkennung (ASR), Large Language Models, BOS-/Feuerwehrfunk</span><span class="lang-en" lang="en">Automatic speech recognition (ASR), large language models, emergency service radio</span></span></li>
+        <li><span class="spec-key lang-de" lang="de">Methode</span><span class="spec-key lang-en" lang="en">Method</span><span><span class="lang-de" lang="de">Design Science Research, kontrolliertes Experiment, Ablationsstudie</span><span class="lang-en" lang="en">Design science research, controlled experiment, ablation study</span></span></li>
+        <li><span class="spec-key lang-de" lang="de">Werkzeuge</span><span class="spec-key lang-en" lang="en">Tools</span><span><span class="lang-de" lang="de">ARCTA, Whisper, Ollama, PMR446-Funkgeräte, SDR-Empfänger</span><span class="lang-en" lang="en">ARCTA, Whisper, Ollama, PMR446 radios, SDR receiver</span></span></li>
+        <li><span class="spec-key lang-de" lang="de">Status</span><span class="spec-key lang-en" lang="en">Status</span><span><span class="lang-de" lang="de">Laufend</span><span class="lang-en" lang="en">Ongoing</span></span></li>
+        <li><span class="spec-key lang-de" lang="de">Zuletzt aktualisiert</span><span class="spec-key lang-en" lang="en">Last updated</span><span><time datetime="2026-12-07"><span class="lang-de" lang="de">07.12.2026</span><span class="lang-en" lang="en">7 Dec 2026</span></time></span></li>
+      </ul>
+    </div>
+
+    <div class="detail-nav">
+      <a href="../projects.html">← <span class="lang-de" lang="de">Alle Projekte</span><span class="lang-en" lang="en">All projects</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-grid">
+    <span class="footer-note">© 2026 Ralf Hörhager</span>
+    <ul class="footer-links">
+      <li><a href="../index.html"><span class="lang-de" lang="de">Start</span><span class="lang-en" lang="en">Home</span></a></li>
+      <li><a href="../projects.html"><span class="lang-de" lang="de">Projekte</span><span class="lang-en" lang="en">Projects</span></a></li>
+      <li><a href="../index.html#kontakt"><span class="lang-de" lang="de">Kontakt</span><span class="lang-en" lang="en">Contact</span></a></li>
+      <li><a href="../gallery.html"><span class="lang-de" lang="de">Galerie</span><span class="lang-en" lang="en">Gallery</span></a></li>
+      <li><a href="https://github.com/RatgebenderWolf" rel="me noopener">GitHub</a></li>
+    </ul>
+  </div>
+  <div class="wrap footer-legal">
+    <a href="../impressum.html"><span class="lang-de" lang="de">Impressum</span><span class="lang-en" lang="en">Legal notice</span></a>
+    <a href="../datenschutz.html"><span class="lang-de" lang="de">Datenschutz</span><span class="lang-en" lang="en">Privacy</span></a>
+    <span class="footer-updated"><span class="lang-de" lang="de">Zuletzt aktualisiert</span><span class="lang-en" lang="en">Last updated</span> <time datetime="2026-12-07"><span class="lang-de" lang="de">07.12.2026</span><span class="lang-en" lang="en">7 Dec 2026</span></time></span>
+  </div>
+</footer>
+
+</body>
+</html>

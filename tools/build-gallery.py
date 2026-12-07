@@ -234,18 +234,18 @@ def ableitungen_bauen(dateien):
 def main():
     originale_schuetzen()
 
-    if not os.path.isdir(SRC):
-        sys.exit(f"Ordner fehlt: {SRC}\nDort die Originalbilder ablegen.")
+    # originals/ darf fehlen oder unvollstaendig sein (z. B. frischer Clone):
+    # Bilder, die schon veroeffentlicht sind, bleiben dann stehen (s. u.).
     dateien = sorted(f for f in os.listdir(SRC)
                      if f.lower().endswith(EXT) and not f.startswith(".")
-                     and os.path.isfile(os.path.join(SRC, f)))
-    if not dateien:
-        sys.exit(f"Keine Bilder in {SRC}")
+                     and os.path.isfile(os.path.join(SRC, f))) if os.path.isdir(SRC) else []
 
     with open(DATA, encoding="utf-8") as fh:
         daten = json.load(fh)
     tags_def = daten.get("tags", {})
     photos   = daten.get("photos", [])
+    if not dateien and not photos:
+        sys.exit(f"Keine Bilder in {SRC}")
 
     print(f"Ableitungen erzeugt: {ableitungen_bauen(dateien)}")
 
@@ -255,7 +255,7 @@ def main():
     for name in dateien:
         eintrag = nach_stamm.get(stamm(name))
         if eintrag is None:
-            eintrag = {"datei": name, "datum": "", "ort": "", "tags": [],
+            eintrag = {"datei": name, "original": name, "datum": "", "ort": "", "tags": [],
                        "kamera": "", "de": "", "en": "", "exif": {}}
             photos.append(eintrag)
             nach_stamm[stamm(name)] = eintrag
@@ -282,7 +282,21 @@ def main():
         eintrag.setdefault("de", "")     # optional; leer -> Tags als Rueckfall
         eintrag.setdefault("en", "")
 
-    verwaist = [p for p in photos if stamm(p["datei"]) not in {stamm(d) for d in dateien}]
+    # Eintrag ohne Original: bleibt, solange beide Ableitungen noch da sind
+    # (Original liegt nur auf einem anderen Rechner / im Backup). Die exif-
+    # Angaben bleiben dann unveraendert. Entfernt wird er erst, wenn auch die
+    # Ableitungen fehlen — so wie nach "Bild entfernen" in tag-photos.py.
+    def veroeffentlicht(p):
+        return all(os.path.exists(os.path.join(OUT, sub, stamm(p["datei"]) + ".webp"))
+                   for sub, _, _ in SIZES)
+
+    vorhanden = {stamm(d) for d in dateien}
+    ohne_original = [p for p in photos if stamm(p["datei"]) not in vorhanden]
+    behalten = [p for p in ohne_original if veroeffentlicht(p)]
+    verwaist = [p for p in ohne_original if not veroeffentlicht(p)]
+    if behalten:
+        print(f"\nHinweis — {len(behalten)} Bild(er) ohne Original in originals/, "
+              "bleiben mit den vorhandenen Ableitungen auf der Seite.")
     if verwaist:
         print("\nWARNUNG — Eintraege ohne Bilddatei, werden entfernt:")
         for p in verwaist:

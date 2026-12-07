@@ -5,7 +5,7 @@ KI-Vorschlaege fuer Tags ueber OpenRouter.
 Wird von tag-photos.py benutzt, laesst sich zum Ausprobieren aber auch
 direkt aufrufen:
 
-    python3 tools/ki_tags.py images/gallery/thumb/IMG_8020.webp
+    python3 tools/ki_tags.py images/gallery/thumb/2026-10-07_IMG_8020.webp
 
 Geschickt wird nur das Vorschaubild (800 px, ohne Metadaten — dieselbe
 Datei, die ohnehin auf der Website liegt), dazu die Tag-Liste, der Ort und

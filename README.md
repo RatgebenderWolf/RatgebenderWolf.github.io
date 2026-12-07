@@ -1,3 +1,10 @@
+> **Hinweis: KI-generierter Code**
+>
+> Dieses Projekt wurde mit KI (Claude Code von Anthropic) entwickelt. Der
+> Quellcode wurde keinem manuellen Code-Review unterzogen, sondern
+> ausschließlich durch automatisierte Tests (pytest) und praktische Erprobung
+> geprüft. Nutzung auf eigene Verantwortung.
+
 # RatgebenderWolf.github.io
 
 Portfolio-Website von Ralf Hörhager — <https://ratgebenderwolf.github.io/>
@@ -29,6 +36,8 @@ tools/build-pages.py    Quellen -> deutsche und englische Seiten + sitemap.xml
 tools/build-gallery.py  Galerie bauen (Vorschaubilder + Bildliste)
 tools/tag-photos.py     Galerie-Werkzeug: aufnehmen, verschlagworten, bauen
 tools/ki_tags.py        KI-Vorschläge für Tags über OpenRouter
+tools/dateinamen.py     eindeutige Bildnamen (Datum vorne), genutzt von tag-photos/rename-photos
+tools/rename-photos.py  Bestand einmalig auf eindeutige Namen umstellen
 tools/serve.py          lokaler Server ohne Browser-Cache
 
 index.html, projects.html, gallery.html, …   ERZEUGT — nicht bearbeiten
@@ -61,6 +70,16 @@ als „Galerie-Werkzeug“). Ein Terminal ist nicht nötig:
 1. **Bilder hinzufügen …** — Dateien wählen; sie werden nach `originals/`
    kopiert, danach baut das Werkzeug die Galerie und springt zum ersten neuen
    Bild. Die KI wird dabei **nicht** gefragt — erst per Knopf.
+   Jedes Bild bekommt dabei einen **eindeutigen Namen**: das Aufnahmedatum
+   aus dem EXIF (ohne EXIF: Dateidatum) kommt vorne dran, aus `IMG_0001.JPG`
+   wird `2026-12-05_IMG_0001.JPG`; ist der Name schon vergeben, folgt `_2`,
+   `_3` … Geprüft wird gegen `originals/`, `photos.json` und die
+   veröffentlichten Bilder — so überschreibt ein neues `IMG_0001` nie ein
+   altes, auch wenn die Originale nicht auf diesem Rechner liegen. Dasselbe
+   Bild ein zweites Mal hinzuzufügen wird am Inhalt erkannt und übersprungen
+   (soweit das Original hier in `originals/` liegt). Der ursprüngliche
+   Kameraname bleibt in `photos.json` im Feld `"original"` erhalten und
+   steht im Werkzeug neben dem Dateinamen
 2. Ort, Tags, Beschreibung prüfen bzw. ergänzen, **Speichern**.
 3. **Galerie bauen** — `build-gallery.py` + `build-pages.py`, Ausgabe im
    Protokollfenster. Ungespeichertes wird vorher gespeichert.
@@ -141,6 +160,12 @@ EXIF, bleiben die Felder leer und lassen sich in `tag-photos.py` eintragen.
   Aufnahmezeit und potenziell GPS bleiben in den Originalen und gehen nicht online
 - liest Datum, Kamera, Objektiv, Brennweite, Blende, Belichtungszeit und ISO aus
   und trägt sie ein — **immer nur in leere Felder**, eigene Angaben bleiben stehen
+- fehlt zu einem Eintrag das Original (z. B. auf einem frisch geklonten
+  Rechner ohne `originals/`), **bleibt das Bild auf der Seite**, solange
+  Vorschau und Großbild unter `images/gallery/` liegen; seine EXIF-Angaben
+  bleiben unverändert. Neue Bilder lassen sich so auch ohne die alten
+  Originale hinzufügen. Entfernt wird ein Eintrag erst, wenn auch die
+  Ableitungen fehlen — so wie nach „Bild entfernen“
 - ordnet über den Dateistamm zu: ersetzt du `foo.webp` durch `foo.png`, behält
   das Bild seine Tags und Beschreibungen
 - schreibt Kamera und Aufnahmedaten als `data-cam` / `data-exif` ins Markup —
