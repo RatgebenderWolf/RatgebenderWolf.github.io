@@ -149,15 +149,23 @@ header.site{
 .corner.br{ bottom:-1px; right:-1px; border-left:none; border-top:none; }
 
 /* buttons ------------------------------------------------------------------ */
+/* Alle Buttons gleich: durchsichtig mit Rahmen, beim Hovern dunkel.
+   "3D": harter, versetzter Schatten wie eine Taste — beim Hovern hebt sich
+   der Button an, beim Klicken wird er eingedrückt (Schatten verschwindet). */
 .btn{
   display:inline-flex; align-items:center; gap:0.5em;
   font-family:'IBM Plex Mono', ui-monospace, monospace; font-size:0.82rem;
   text-decoration:none; padding:0.75em 1.3em; border:1px solid var(--ink);
-  color:var(--ink); transition:background .15s, color .15s;
+  color:var(--ink); background:transparent; cursor:pointer;
+  box-shadow:3px 3px 0 var(--ink);
+  transition:background .15s, color .15s, transform .1s, box-shadow .1s;
 }
-.btn:hover{ background:var(--ink); color:var(--paper); }
-.btn.primary{ background:var(--ink); color:var(--paper); }
-.btn.primary:hover{ background:var(--blue); border-color:var(--blue); }
+.btn:hover{
+  background:var(--ink); color:var(--paper);
+  transform:translate(-1px, -1px); box-shadow:4px 4px 0 var(--blue);
+}
+.btn:active{ transform:translate(3px, 3px); box-shadow:0 0 0 var(--ink); }
+.btn:focus-visible{ outline:2px solid var(--blue); outline-offset:3px; }
 
 /* hero ---------------------------------------------------------------------- */
 .hero{

@@ -11,6 +11,26 @@ im Browser getestet), die Änderung nach `_src/` übernehmen und neu bauen.
 
 ## 2026-12-07
 
+### Buttons einheitlich, mit „3D“-Effekt
+- Alle `.btn` sehen gleich aus wie bisher „Kontakt“: durchsichtig, schwarzer
+  Rahmen und Text; beim Hovern schwarz mit heller Schrift. Variante
+  `.btn.primary` (schwarz gefüllt) entfernt — CSS und Markup in
+  `_src/index.html` und `_src/404.html`
+- „3D“: harter Versatzschatten (3 px, schwarz); Hover hebt den Button um
+  1 px an, Schatten wird blau; Klick drückt ihn ein (Schatten weg).
+  Dazu `background:transparent` und `cursor:pointer` — wichtig für den
+  `<button>` „Filter zurücksetzen“ in der Galerie — und ein sichtbarer
+  Fokusrahmen für die Tastatur. `prefers-reduced-motion` greift weiter
+
+### Startseite: Masterarbeit in „Aktuelle Arbeiten“
+- Vorschau-Karte zur Masterarbeit (verlinkt) ersetzt die Anomalieerkennung
+  bei Industrieöfen. Reihenfolge chronologisch nach Beginn, neueste zuerst:
+  Masterarbeit (11.2026), ARCTA (03.2026), AI Plywood (02.2026)
+- Hero: Zeile „stand 04.10.2026“ über dem Namen entfernt (Klartext, kein
+  `<time>` — war beim Datums-Update übersehen worden). Datumsangaben der
+  Startseite jetzt nur noch: „Stand“ beim Lebenslauf und „Zuletzt
+  aktualisiert“ in der Fußzeile, beide 07.12.2026
+
 ### Masterarbeit als neues Projekt, Studientext angepasst, KI-Hinweis
 - Neue Detailseite `_src/projects/masterarbeit-asr-llm-funk.html`
   („Evaluating Knowledge-Based LLM Post-Correction for Automatic Speech
@@ -28,8 +48,6 @@ im Browser getestet), die Änderung nach `_src/` übernehmen und neu bauen.
 - Startseite, Lebenslauf: Beschreibung des Masterstudiums neu — „Akademisches
   Masterprogramm rund um Konzeption, Design, Entwicklung und Test von
   Systemen für die Industrie der Zukunft“ (DE/EN); Stand aktualisiert
-- Offen: Die Vorschau „Neueste Projekte“ auf der Startseite zeigt die
-  Masterarbeit noch nicht
 - `README.md`: Hinweis „KI-generierter Code“ an den Anfang gestellt
 
 ### Galerie bauen ohne vollständiges `originals/`
