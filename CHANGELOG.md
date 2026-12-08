@@ -9,6 +9,40 @@ Grundregel aus der README: **nur `_src/` von Hand bearbeiten**, danach
 sind Ausgabe. Wird doch einmal direkt in der Ausgabe geändert (z. B. schnell
 im Browser getestet), die Änderung nach `_src/` übernehmen und neu bauen.
 
+## 2026-12-08
+
+### ARCTA: Link zum öffentlichen Repository
+- Das Repository https://github.com/RatgebenderWolf/ARCTA ist jetzt
+  öffentlich. Verlinkt auf der Detailseite
+  (`_src/projects/arcta-funkprotokoll.html`): Satz am Ende des ersten
+  Beschreibungsabsatzes (DE/EN) und neue Zeile „Quellcode“ / „Source code“
+  in der Projekt-Infoliste
+- „Zuletzt aktualisiert“ der Detailseite (Infoliste und Fußzeile) auf
+  08.12.2026
+
+### ARCTA: Titel „Prototyp und Evaluierung“
+- Projekt 2 war Aufbau und Evaluierung des ersten ARCTA-Prototyps, nicht
+  „ARCTA“ als abgeschlossenes Gesamtsystem (die Arbeit daran geht in der
+  Masterarbeit weiter). Der alte Titel „ARCTA — Automated Radio
+  Communication Transcription & Analysis“ war daher irreführend
+- Neuer Titel „ARCTA — Prototyp und Evaluierung“ / „ARCTA — Prototype and
+  Evaluation“: `<h1>`, `<title>`, `og:title` der Detailseite, Zeitleiste
+  (`_src/projects.html`) und Karte auf der Startseite
+- Kurzbeschreibungen (Zeitleiste, Startseite, `meta description`,
+  `og:description`) nennen jetzt den ersten Prototyp; der ausgeschriebene
+  Name steht in der Zeitleisten-Beschreibung. Beschreibungstext der
+  Detailseite unverändert
+
+### Kopfzeile: seitlicher Abstand auf schmalen Bildschirmen
+- Auf dem Handy bzw. in schmalen Fenstern lagen Name und Menü direkt am
+  linken Rand, der DE/EN-Schalter am rechten. Ursache: `<nav class="wrap nav">`
+  — `.nav{ padding:1.1rem 0 }` (und in der 560-px-Regel `padding:0.9rem 0
+  0.6rem`) setzte als Kurzwert den seitlichen Abstand von `.wrap` (1.5rem)
+  auf 0. Jetzt nur `padding-top`/`padding-bottom`, die Kopfzeile fluchtet
+  wieder mit dem Inhalt darunter
+- Gleicher Fehler bei `.notfound` (404-Seite, `wrap notfound`) behoben
+- Merkregel: Auf Elementen mit `.wrap` keinen `padding`-Kurzwert verwenden
+
 ## 2026-12-07
 
 ### Buttons einheitlich, mit „3D“-Effekt

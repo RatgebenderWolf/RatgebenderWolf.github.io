@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title data-en="ARCTA — Automated Radio Communication Transcription &amp; Analysis | Ralf Hörhager">ARCTA — Automated Radio Communication Transcription &amp; Analysis | Ralf Hörhager</title>
-<meta name="description" content="ARCTA erzeugt aus dialektbehaftetem Feuerwehr- und BOS-Sprechfunk ein normiertes, hochdeutsches Einsatzprotokoll — Speech-to-Text mit LLM-Nachkorrektur, evaluiert mit EvalARCTA." data-en="ARCTA turns dialect-heavy fire service and emergency radio traffic into a normalised, standard-German incident log — speech-to-text with LLM post-correction, evaluated with EvalARCTA.">
+<title data-en="ARCTA — Prototype and Evaluation | Ralf Hörhager">ARCTA — Prototyp und Evaluierung | Ralf Hörhager</title>
+<meta name="description" content="Aufbau und Evaluierung des ersten ARCTA-Prototyps: aus dialektbehaftetem Feuerwehr- und BOS-Sprechfunk ein normiertes, hochdeutsches Einsatzprotokoll — Speech-to-Text mit LLM-Nachkorrektur, evaluiert mit EvalARCTA." data-en="Building and evaluating the first ARCTA prototype: turning dialect-heavy fire service and emergency radio traffic into a normalised, standard-German incident log — speech-to-text with LLM post-correction, evaluated with EvalARCTA.">
 <meta name="author" content="Ralf Hörhager">
 <link rel="canonical" href="https://ralfhoerhager.com/projects/arcta-funkprotokoll.html">
 <meta property="og:type" content="article">
-<meta property="og:title" content="ARCTA — Automated Radio Communication Transcription &amp; Analysis" data-en="ARCTA — Automated Radio Communication Transcription &amp; Analysis">
-<meta property="og:description" content="Automatisierte Transkription und Analyse von Feuerwehr- und BOS-Sprechfunk. WER von 18,5 % auf 4,8 % gesenkt." data-en="Automated transcription and analysis of fire service and emergency radio traffic. WER reduced from 18.5 % to 4.8 %.">
+<meta property="og:title" content="ARCTA — Prototyp und Evaluierung" data-en="ARCTA — Prototype and Evaluation">
+<meta property="og:description" content="Erster Prototyp für die automatisierte Transkription und Analyse von Feuerwehr- und BOS-Sprechfunk. WER von 18,5 % auf 4,8 % gesenkt." data-en="First prototype for the automated transcription and analysis of fire service and emergency radio traffic. WER reduced from 18.5 % to 4.8 %.">
 <meta property="og:url" content="https://ralfhoerhager.com/projects/arcta-funkprotokoll.html">
 <meta property="og:image" content="https://ralfhoerhager.com/images/profile.jpg">
 <meta property="og:locale" content="de_AT">
@@ -43,7 +43,7 @@
   <div class="wrap detail-hero">
     <a href="../projects.html" class="back-link">← <span class="lang-de" lang="de">Zurück zur Zeitleiste</span><span class="lang-en" lang="en">Back to timeline</span></a>
     <p class="eyebrow"><span class="lang-de" lang="de">Masterstudiengang — Projekt 2</span><span class="lang-en" lang="en">Master's programme — project 2</span></p>
-    <h1>ARCTA — Automated Radio Communication Transcription &amp; Analysis</h1>
+    <h1><span class="lang-de" lang="de">ARCTA — Prototyp und Evaluierung</span><span class="lang-en" lang="en">ARCTA — Prototype and Evaluation</span></h1>
     <div class="detail-meta">
       <span class="status done"><span class="lang-de" lang="de">Abgeschlossen</span><span class="lang-en" lang="en">Completed</span></span>
       <span class="when mono">03.2026 — 06.2026</span>
@@ -57,8 +57,8 @@
 
       <p class="eyebrow"><span class="lang-de" lang="de">Beschreibung</span><span class="lang-en" lang="en">About</span></p>
       <p>
-        <span class="lang-de" lang="de">ARCTA ist eine Anwendung zur automatisierten Transkription, Strukturierung und Analyse von Feuerwehr- und BOS-Sprechfunk. Aus dialektbehafteten Audioaufnahmen wird ein normiertes, hochdeutsches Einsatzprotokoll erzeugt. Die Verarbeitung erfolgt in zwei Stufen: Zunächst wandelt ein Spracherkenner (Speech-to-Text, STT) das Audio in Rohtext um; anschließend korrigiert und strukturiert ein großes Sprachmodell (LLM) diesen Text — Dialektkorrektur, Erkennung von Sender und Empfänger, Klassifikation.</span>
-        <span class="lang-en" lang="en">ARCTA is an application for the automated transcription, structuring and analysis of fire service and emergency radio traffic. It turns dialect-heavy audio recordings into a normalised, standard-German incident log. Processing happens in two stages: first a speech recogniser (speech-to-text, STT) converts the audio into raw text; a large language model (LLM) then corrects and structures that text — dialect correction, sender and receiver identification, classification.</span>
+        <span class="lang-de" lang="de">ARCTA ist eine Anwendung zur automatisierten Transkription, Strukturierung und Analyse von Feuerwehr- und BOS-Sprechfunk. Aus dialektbehafteten Audioaufnahmen wird ein normiertes, hochdeutsches Einsatzprotokoll erzeugt. Die Verarbeitung erfolgt in zwei Stufen: Zunächst wandelt ein Spracherkenner (Speech-to-Text, STT) das Audio in Rohtext um; anschließend korrigiert und strukturiert ein großes Sprachmodell (LLM) diesen Text — Dialektkorrektur, Erkennung von Sender und Empfänger, Klassifikation. Der Quellcode ist öffentlich auf <a href="https://github.com/RatgebenderWolf/ARCTA" rel="noopener">GitHub</a> verfügbar.</span>
+        <span class="lang-en" lang="en">ARCTA is an application for the automated transcription, structuring and analysis of fire service and emergency radio traffic. It turns dialect-heavy audio recordings into a normalised, standard-German incident log. Processing happens in two stages: first a speech recogniser (speech-to-text, STT) converts the audio into raw text; a large language model (LLM) then corrects and structures that text — dialect correction, sender and receiver identification, classification. The source code is publicly available on <a href="https://github.com/RatgebenderWolf/ARCTA" rel="noopener">GitHub</a>.</span>
       </p>
 
       <p>
@@ -151,9 +151,10 @@
         <li><span class="spec-key lang-de" lang="de">Zeitraum</span><span class="spec-key lang-en" lang="en">Period</span><span><span class="lang-de" lang="de">03.2026 — 06.2026</span><span class="lang-en" lang="en">03.2026 — 06.2026</span></span></li>
         <li><span class="spec-key lang-de" lang="de">Bereich</span><span class="spec-key lang-en" lang="en">Field</span><span><span class="lang-de" lang="de">Speech-to-Text, Large Language Models, BOS-/Feuerwehrfunk</span><span class="lang-en" lang="en">Speech-to-text, large language models, emergency service radio</span></span></li>
         <li><span class="spec-key lang-de" lang="de">Werkzeuge</span><span class="spec-key lang-en" lang="en">Tools</span><span><span class="lang-de" lang="de">EvalARCTA (auf Basis von jiwer)</span><span class="lang-en" lang="en">EvalARCTA (built on jiwer)</span></span></li>
+        <li><span class="spec-key lang-de" lang="de">Quellcode</span><span class="spec-key lang-en" lang="en">Source code</span><span><a href="https://github.com/RatgebenderWolf/ARCTA" rel="noopener">github.com/RatgebenderWolf/ARCTA</a></span></li>
         <li><span class="spec-key lang-de" lang="de">Empfehlung</span><span class="spec-key lang-en" lang="en">Recommendation</span><span><span class="lang-de" lang="de">microsoft/mai-transcribe-1.5 + gemini-3.5-flash:nitro</span><span class="lang-en" lang="en">microsoft/mai-transcribe-1.5 + gemini-3.5-flash:nitro</span></span></li>
         <li><span class="spec-key lang-de" lang="de">Status</span><span class="spec-key lang-en" lang="en">Status</span><span><span class="lang-de" lang="de">Abgeschlossen</span><span class="lang-en" lang="en">Completed</span></span></li>
-        <li><span class="spec-key lang-de" lang="de">Zuletzt aktualisiert</span><span class="spec-key lang-en" lang="en">Last updated</span><span><time datetime="2026-08-24"><span class="lang-de" lang="de">24.08.2026</span><span class="lang-en" lang="en">24 Aug 2026</span></time></span></li>
+        <li><span class="spec-key lang-de" lang="de">Zuletzt aktualisiert</span><span class="spec-key lang-en" lang="en">Last updated</span><span><time datetime="2026-12-08"><span class="lang-de" lang="de">08.12.2026</span><span class="lang-en" lang="en">8 Dec 2026</span></time></span></li>
       </ul>
     </div>
 
@@ -178,7 +179,7 @@
   <div class="wrap footer-legal">
     <a href="../impressum.html"><span class="lang-de" lang="de">Impressum</span><span class="lang-en" lang="en">Legal notice</span></a>
     <a href="../datenschutz.html"><span class="lang-de" lang="de">Datenschutz</span><span class="lang-en" lang="en">Privacy</span></a>
-    <span class="footer-updated"><span class="lang-de" lang="de">Zuletzt aktualisiert</span><span class="lang-en" lang="en">Last updated</span> <time datetime="2026-08-24"><span class="lang-de" lang="de">24.08.2026</span><span class="lang-en" lang="en">24 Aug 2026</span></time></span>
+    <span class="footer-updated"><span class="lang-de" lang="de">Zuletzt aktualisiert</span><span class="lang-en" lang="en">Last updated</span> <time datetime="2026-12-08"><span class="lang-de" lang="de">08.12.2026</span><span class="lang-en" lang="en">8 Dec 2026</span></time></span>
   </div>
 </footer>
 
